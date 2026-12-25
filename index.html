@@ -4,32 +4,58 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#f3f3f1">
+    <meta name="theme-color" content="#06231b">
     <meta name="description"
         content="Ali Rayyan, software engineering student and cybersecurity practitioner. Explore engineering projects, SOC investigations, internships, and evidence.">
     <meta property="og:title" content="Ali Rayyan | Software engineering & cybersecurity">
     <meta property="og:description" content="Engineering projects, defensive-security work, and practical learning.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://aliray-yan.github.io/Portfolio/images/img2.jpeg">
+    <link rel="canonical" href="https://aliray-yan.github.io/Portfolio/">
+    <meta property="og:url" content="https://aliray-yan.github.io/Portfolio/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Ali Rayyan | Software engineering &amp; cybersecurity">
+    <meta name="twitter:description" content="Engineering projects, defensive-security work, and practical learning.">
+    <meta name="twitter:image" content="https://aliray-yan.github.io/Portfolio/images/img2.jpeg">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Ali Rayyan",
+            "url": "https://aliray-yan.github.io/Portfolio/",
+            "image": "https://aliray-yan.github.io/Portfolio/images/img2.jpeg",
+            "email": "mailto:alirayyancyber@gmail.com",
+            "description": "Software engineering student and cybersecurity practitioner.",
+            "address": { "@type": "PostalAddress", "addressCountry": "PK" },
+            "affiliation": { "@type": "CollegeOrUniversity", "name": "Government College University, Faisalabad" },
+            "knowsAbout": ["Software engineering", "Security operations", "Detection engineering", "Digital forensics", "React", "Next.js", "Python"],
+            "sameAs": ["https://github.com/aliray-yan", "https://www.linkedin.com/in/ali-rayyan-cybersecurity/"]
+        }
+    }
+    </script>
     <title>Ali Rayyan | Software engineering & cybersecurity</title>
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20261030-2">
-    <script src="script.js?v=20261030" defer></script>
+    <link rel="preload" as="image" href="images/ali-cutout.webp" imagesrcset="images/ali-cutout-720.webp 720w, images/ali-cutout.webp 1280w" imagesizes="(max-width: 760px) 108vw, 48vw" type="image/webp">
+    <link rel="stylesheet" href="style.css?v=20261225b">
+    <script src="script.js?v=20261225b" defer></script>
+    <script>try { var t = localStorage.getItem("portfolio-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t } catch (e) { }</script>
     <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("js-fx"); setTimeout(function () { document.documentElement.classList.remove("js-fx") }, 3000) }</script>
-    <script src="fx/fx.js?v=20261030" defer></script>
+    <script src="fx/fx.js?v=20261225b" defer></script>
 </head>
 
 <body><a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#home">Ali Rayyan</a>
-            <div class="nav-links" id="navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a
+            <div class="nav-links" id="navigation"><a href="#work">Work</a><a href="#evidence">Evidence</a><a href="#experience">Experience</a><a
                     href="#about">About</a><a href="#resumes">Resumes</a><a
-                    href="mailto:alirayyancyber@gmail.com">Contact</a></div><button class="menu-toggle"
+                    href="#contact">Contact</a></div><button class="menu-toggle"
                 aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24"
                     aria-hidden="true">
                     <path d="M4 8h16M4 16h16" />
@@ -45,125 +71,166 @@
         </nav>
     </header>
     <main id="main">
-        <section class="hero wrap" id="home">
+        <section class="hero" id="home">
+            <h1 class="hero-name"><span class="hero-word hero-first">Ali</span> <span class="hero-figure"><img
+                        src="images/ali-cutout.webp" srcset="images/ali-cutout-720.webp 720w, images/ali-cutout.webp 1280w"
+                        sizes="(max-width: 760px) 108vw, 48vw" alt="" width="1280" height="1470"
+                        fetchpriority="high"></span> <span class="hero-word hero-last">Rayyan</span></h1>
             <div class="hero-copy">
-                <h1>Ali Rayyan</h1>
-                <p class="hero-role">Software engineering.<br>Defensive security.</p>
-                <p class="hero-intro">I’m a software engineering student at GCUF. I build applications and security
-                    tools, investigate threats, and document what I learn.</p><a class="button" href="#work">See
-                    selected work</a>
-                <p class="hero-note">Open to software engineering and cybersecurity opportunities.</p>
-            </div>
-            <figure class="portrait-block"><img src="images/img2.jpeg" alt="Ali Rayyan" width="1280" height="1600"
-                    fetchpriority="high">
-                <figcaption>Based in Pakistan<br>BS Software Engineering · Expected 2027</figcaption>
-            </figure>
-            <div class="hero-evidence">
-                <p><span>Recent engineering work</span>Frontend AI Engineering Intern · FlyRank</p>
-                <p><span>Security practice</span>SOC labs · Detection engineering · Digital forensics</p><a
-                    class="evidence-cta" href="https://github.com/aliray-yan/Evidence-Portfolio" target="_blank"
-                    rel="noopener noreferrer"><span>Browse supporting evidence</span></a>
+                <p class="hero-role">I build software, and I <span class="mark">investigate</span> how it gets attacked.</p>
+                <p class="hero-intro">Software engineering student at GCUF in Pakistan, graduating in 2027. Open to software
+                    engineering and cybersecurity roles.</p>
+                <div class="hero-actions"><a class="button" href="#work">See selected work</a><a class="inline-link"
+                        href="#resumes">Get my resume</a></div>
             </div>
         </section>
-        <section class="section wrap" id="work">
-            <div class="section-title">
+        <section class="work" id="work">
+            <div class="wrap section-title">
                 <h2>Selected work</h2>
-                <p>Software built, systems investigated,<br>and the evidence behind them.</p>
+                <p>Software I built, systems I investigated, and a source link for every one.</p>
             </div>
-            <article class="case-study case-featured reveal">
+            <article class="case case-flyrank">
                 <div class="case-image"><img src="images/projects/flyrank-ai-chat.jpg"
-                        alt="The AI chat interface in the FlyRank portfolio capstone" width="1920" height="1080"
+                        alt="The FlyRank portfolio site with its AI assistant answering a question about projects" width="1920" height="1080"
                         loading="lazy"></div>
                 <div class="case-copy">
-                    <p class="project-kind">Frontend AI engineering internship · 2026</p>
                     <h3>FlyRank portfolio CMS</h3>
+                    <p class="project-kind">Frontend AI engineering internship, 2026</p>
                     <p>A full-stack portfolio with content management and a streaming AI assistant. I built CRUD
-                        workflows, authentication, media uploads, and tools that let the assistant retrieve project
-                        information.</p>
+                        workflows, authentication, media uploads, and three server-side tools the assistant uses to search
+                        projects, chart skills, and draft introductions.</p>
                     <p class="case-detail"><strong>Engineering focus</strong>Next.js, TypeScript, Prisma and PostgreSQL.
-                        Input validation, role-based access, stream recovery, and accessible component testing.</p><a
-                        class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" target="_blank"
-                        rel="noopener noreferrer">Explore code and documentation</a>
+                        Input validation, role-based access, stream recovery, and accessible component testing.</p>
+                    <div class="case-links"><a class="button" href="https://cyber-portfolio-cms.vercel.app/" target="_blank" rel="noopener noreferrer">Open the
+                            live demo</a><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" target="_blank" rel="noopener noreferrer">Code and
+                            documentation</a></div>
                 </div>
             </article>
-            <div class="project-duo">
-                <article class="case-text reveal">
-                    <p class="project-kind">Independent security software</p>
-                    <h3>SecureOps & IHADRS</h3>
-                    <p>A SOC workbench and a Windows endpoint-detection project, connected through an alert-ingestion
-                        API.</p>
-                    <p>I worked on alert triage, IOC enrichment, case workflows, and reporting in SecureOps. IHADRS adds
-                        endpoint monitoring, detection rules, and queued alert export with stable identifiers and retry
-                        handling.</p>
-                    <p class="case-detail"><strong>Engineering focus</strong>React, FastAPI, SQLAlchemy, Python and
-                        PyQt6. Rule-based detection, audit trails, caching, and WebSocket updates.</p>
-                    <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main"
-                            target="_blank" rel="noopener noreferrer">SecureOps repository</a><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank"
-                            rel="noopener noreferrer">IHADRS repository</a></div>
-                </article>
-                <article class="mobile-case reveal">
-                    <figure><img src="images/ihadrs-mobile.jpeg" alt="IHADRS Mobile application interface"
-                            loading="lazy" width="360" height="800"></figure>
-                    <div>
-                        <p class="project-kind">Android project foundation</p>
-                        <h3>IHADRS Mobile</h3>
-                        <p>An offline-first mobile threat-defense foundation with local monitoring, detection layers,
-                            and response orchestration.</p>
-                        <p class="case-detail">Kotlin · Jetpack Compose · Room · WorkManager</p><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" target="_blank"
-                            rel="noopener noreferrer">View Android project</a>
+            <div class="suite">
+                <article class="case case-secureops">
+                    <div class="case-copy">
+                        <h3>SecureOps</h3>
+                        <p class="project-kind">Independent security software</p>
+                        <p>A workbench where a SOC analyst can triage alerts, enrich indicators, run playbooks, and carry a
+                            case through to a report. It accepts endpoint alerts from IHADRS through its own ingestion API.</p>
+                        <p class="case-detail"><strong>Engineering focus</strong>React, FastAPI and SQLAlchemy. Role-based
+                            access, audit logs, live WebSocket alerts, and adapters for seven threat-intelligence
+                            services.</p>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main"
+                                target="_blank" rel="noopener noreferrer">SecureOps repository</a></div>
                     </div>
+                    <figure>
+                        <div class="case-image"><img src="images/projects/secureops-playbooks.webp"
+                                alt="The SecureOps playbook builder with an editable brute-force response workflow"
+                                width="1600" height="956" loading="lazy"></div>
+                        <figcaption>The playbook builder, running locally with demo data.</figcaption>
+                    </figure>
                 </article>
-            </div>
-            <article class="case-study automation-case reveal">
-                <div class="case-copy">
-                    <p class="project-kind">SOC apprenticeship lab</p>
-                    <h3>From CVE feeds<br>to analyst summaries</h3>
-                    <p>I built an n8n workflow that reads vulnerability RSS feeds, uses GPT to summarize the findings,
-                        and formats the output for review. The lab explores how automation can support an analyst’s
-                        daily research.</p>
-                    <p class="case-detail"><strong>Related work</strong>Phishing-email parsing and triage with Elastic
-                        SIEM, a Tines story, and Sublime Security.</p><a class="inline-link"
-                        href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n"
-                        target="_blank" rel="noopener noreferrer">Inspect the workflow</a>
+                <div class="wrap suite-pair">
+                    <article class="case-edr">
+                        <h3>IHADRS Windows EDR</h3>
+                        <p class="project-kind">Independent security software</p>
+                        <p>An endpoint-detection tool that watches processes, files, the registry, and network activity on
+                            Windows, then explains what it flagged.</p>
+                        <p>It ships with 30 detection rules mapped to MITRE ATT&amp;CK, behavioral and correlation engines,
+                            and more than 390 automated tests. Alerts queue locally and retry until SecureOps receives them.</p>
+                        <p class="case-detail"><strong>Engineering focus</strong>Python, PyQt6 and a REST API. Rule engine,
+                            Isolation Forest baseline, and response actions.</p>
+                        <div class="case-links"><a class="inline-link"
+                                href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank" rel="noopener noreferrer">IHADRS repository</a></div>
+                    </article>
+                    <article class="case-mobile">
+                        <div class="phone"><img src="images/ihadrs-mobile.jpeg"
+                                alt="IHADRS Mobile dashboard showing protection status and advice" loading="lazy" width="360"
+                                height="800"></div>
+                        <div>
+                            <h3>IHADRS Mobile</h3>
+                            <p class="project-kind">Android project foundation</p>
+                            <p>An offline-first mobile threat-defense foundation with local monitoring, detection layers, and
+                                response orchestration.</p>
+                            <p class="case-detail">Kotlin, Jetpack Compose, Room, WorkManager</p>
+                            <div class="case-links"><a class="inline-link"
+                                    href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" target="_blank" rel="noopener noreferrer">View Android
+                                    project</a></div>
+                        </div>
+                    </article>
                 </div>
-                <figure class="case-image"><img src="images/n8n.png"
-                        alt="Ali Rayyan's n8n threat-feed automation workflow" width="1600" height="900" loading="lazy">
-                </figure>
+            </div>
+            <article class="case case-n8n wrap">
+                <div class="case-copy">
+                    <h3>From CVE feeds to analyst summaries</h3>
+                    <p class="project-kind">SOC apprenticeship lab</p>
+                    <p>I built an n8n workflow that reads vulnerability RSS feeds, uses GPT to summarize the findings, and
+                        formats the output for review. The lab explores how automation can support an analyst’s daily
+                        research.</p>
+                    <p class="case-detail"><strong>Related work</strong>Phishing-email parsing and triage with Elastic SIEM,
+                        a Tines story, and Sublime Security.</p>
+                    <div class="case-links"><a class="inline-link"
+                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n"
+                            target="_blank" rel="noopener noreferrer">Inspect the workflow</a></div>
+                </div>
+                <div class="case-image"><img src="images/projects/n8n-workflow.webp"
+                        alt="The n8n workflow: an RSS reader feeds a language-model step, which passes its summary to a formatting step"
+                        width="865" height="410" loading="lazy"></div>
             </article>
-            <div class="collection-link">
-                <div>
-                    <h3>The full project collection</h3>
-                    <p>19 public repositories, plus 8 documented labs. Filter by software, cybersecurity, or AI.</p>
-                </div><a class="button button-outline" href="projects.html">Explore all projects</a>
+            <a class="collection-link" href="projects.html"><span class="wrap"><strong>All 33 projects and labs</strong><span>Filter
+                        by software, cybersecurity, or AI</span></span></a>
+        </section>
+        <section class="evidence" id="evidence">
+            <div class="wrap section-title">
+                <h2>Shown, not claimed</h2>
+                <p>Screenshots from my SOC internship at Cyberster. The amber boxes are how I mark a finding. Drag the wall, or
+                    open any image at its source.</p>
+            </div>
+            <div class="wall">
+                <ul class="wall-track">
+                    <li style="--c:0;--r:0"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%202/Day%2014/active%20response%20custom%20rule%20drop.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/brute-force-blocked.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Brute-force source blocked by an active response rule<small>Week 2</small></span></a></li>
+                    <li style="--c:1;--r:0"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%204/Day%2024-25/mitre%20attack.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/mitre-view.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Triggered alerts mapped to MITRE ATT&amp;CK<small>Week 4</small></span></a></li>
+                    <li style="--c:2;--r:0"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%201/Day%201/cyber1.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/packet-capture.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Packet capture annotated in Wireshark<small>Week 1</small></span></a></li>
+                    <li style="--c:3;--r:0"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%204/Day%2022-23/Firewall%20policies.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/firewall-policies.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">FortiGate firewall policies for the lab network<small>Week 4</small></span></a></li>
+                    <li style="--c:4;--r:0"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%205/Day%2032-33/threat%20score%20dexter.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/malware-verdict.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Dexter sample scored malicious in Hybrid Analysis<small>Week 5</small></span></a></li>
+                    <li style="--c:5;--r:0"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%201/Day%207/Dashboard%20creation.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/wazuh-dashboard.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Custom Wazuh dashboard<small>Week 1</small></span></a></li>
+                    <li style="--c:0;--r:1"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%202/Day%2014/custom%20rule%20active%20response.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/active-response.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Active response set to drop an attacker<small>Week 2</small></span></a></li>
+                    <li style="--c:1;--r:1"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%204/Day%2022-23/Gateway%20ip%20dashboard%20connected.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/fortigate-routing.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">FortiGate routing dashboard<small>Week 4</small></span></a></li>
+                    <li style="--c:2;--r:1"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%2010/Screenshot%202026-05-08%20124620.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/recycle-bin.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Deleted program traced through the Recycle Bin in Autopsy<small>Week 10</small></span></a></li>
+                    <li style="--c:3;--r:1"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%203/Day%2018-19/Suricata%20logs%20in%20wazuh%20dashboard.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/suricata-alerts.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Suricata alerts arriving in Wazuh<small>Week 3</small></span></a></li>
+                    <li style="--c:4;--r:1"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%205/Day%2034-35/suricata%20rules%20added.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/custom-rules.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Rules for persistence, keylogging and process injection<small>Week 5</small></span></a></li>
+                    <li style="--c:5;--r:1"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%204/Day%2026-27/windows%2010%20vulberabilities.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/vulnerability-scan.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Vulnerability results for a Windows 10 endpoint<small>Week 4</small></span></a></li>
+                    <li style="--c:0;--r:2"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%201/Day%201/Lab%20diagram.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/lab-topology.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Lab topology: Kali, a Wazuh server and a Windows endpoint<small>Week 1</small></span></a></li>
+                    <li style="--c:1;--r:2"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%206/Rule%20100015.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/rule-100015.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Rule 100015, written to flag encoded files in a case folder<small>Week 6</small></span></a></li>
+                    <li style="--c:2;--r:2"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%204/Day%2022-23/fortigate%20logs.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/fortigate-logs.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">FortiGate logs centralized in Wazuh<small>Week 4</small></span></a></li>
+                    <li style="--c:3;--r:2"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%205/Day%2029-30/normal%20traffic%20before%20malware.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/baseline-capture.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Baseline traffic captured before running njRAT<small>Week 5</small></span></a></li>
+                    <li style="--c:4;--r:2"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%204/Day%2028/Top%20rules%20and%20IP%20Addresses.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/top-rules.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">Top firing rules and source addresses<small>Week 4</small></span></a></li>
+                    <li style="--c:5;--r:2"><a href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Internships/Cyberster%20Internship/Week%202/Day%208-9/logs%20in%20wazuh%20of%20kali.jpg" target="_blank" rel="noopener noreferrer" draggable="false"><img src="images/evidence/file-integrity.webp" alt="" width="720" height="450" loading="lazy" draggable="false"><span class="wall-cap">File integrity monitoring in Wazuh<small>Week 2</small></span></a></li>
+                </ul>
+            </div>
+            <div class="wrap wall-foot">
+                <p class="wall-caption" aria-hidden="true">18 screenshots of the hundreds in the evidence repository</p><a
+                    class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio" target="_blank" rel="noopener noreferrer">Browse all the evidence</a>
             </div>
         </section>
-        <section class="experience-band" id="experience">
-            <div class="wrap section experience-layout">
-                <div class="section-aside">
-                    <h2>Experience</h2>
-                    <p>Practical work across application development and defensive security.</p>
-                </div>
-                <div class="experience-list">
+        <section class="experience wrap" id="experience">
+            <div class="section-title">
+                <h2>Experience</h2>
+                <p>Practical work across application development and defensive security.</p>
+            </div>
+            <div class="experience-list">
                     <article class="experience-item">
                         <p class="experience-date">Jun – Sep 2026</p>
                         <div>
                             <h3>FlyRank</h3>
                             <p class="experience-role">Frontend AI Engineering Intern</p>
                             <p class="project-kind">Internship · Remote</p>
-                            <p>Built a full-stack portfolio CMS and a streaming AI assistant. Developed accessible React
-                                components and tested keyboard interaction, focus management, and error paths.</p>
+                            <p>Shipped a full-stack portfolio CMS and a streaming AI assistant. Built accessible modal, tab, and disclosure components from the W3C patterns and tested keyboard use, focus, and error paths.</p>
                         </div>
                     </article>
                     <article class="experience-item">
                         <p class="experience-date">Mar – May 2026</p>
                         <div>
                             <h3>Cyberster</h3>
-                            <p class="experience-role">SOC Analyst Intern — Blue Team</p>
+                            <p class="experience-role">SOC Analyst Intern, Blue Team</p>
                             <p class="project-kind">Internship · Remote</p>
-                            <p>Integrated FortiGate logging with Wazuh, developed detection rules, and documented
-                                malware analysis, incident response, and digital-forensics investigations.</p>
+                            <p>Centralized FortiGate logs in Wazuh. Analyzed two malware samples, extracted 14 indicators of compromise, and wrote 4 Suricata signatures and 4 Wazuh rules. Rebuilt an 11-event timeline for the M57.biz forensics case.</p>
                         </div>
                     </article>
                     <article class="experience-item">
@@ -172,8 +239,7 @@
                             <h3>Tech Hierarchy</h3>
                             <p class="experience-role">Cybersecurity Threat Research Intern</p>
                             <p class="project-kind">Internship · Remote</p>
-                            <p>Researched major cyber incidents, mapped adversary techniques to MITRE ATT&CK, and
-                                prepared comparative reports with defensive recommendations.</p>
+                            <p>Researched the FBR tax fraud breach, the TPS ransomware attack, and the MOVEit zero-day (CVE-2023-34362). Mapped each to MITRE ATT&amp;CK and recommended defenses in a comparative report.</p>
                         </div>
                     </article>
                     <article class="experience-item">
@@ -183,8 +249,7 @@
                             <p class="experience-role">Cybersecurity Analyst</p>
                             <p class="project-kind">Internship · Remote</p>
                             <p>Built an enterprise SOC lab with VMware, FortiGate, Active Directory, and Wazuh.
-                                Configured network segmentation, centralized logging, and detections for simulated
-                                attacks.</p>
+                                Segmented the network, centralized logging, and tested custom brute-force and reconnaissance rules across 4 endpoints.</p>
                         </div>
                     </article>
                     <article class="experience-item">
@@ -193,18 +258,17 @@
                             <h3>Empirical Training</h3>
                             <p class="experience-role">SOC Analyst Apprentice</p>
                             <p class="project-kind">Training and lab program</p>
-                            <p>Investigated Sentinel and Sumo Logic lab alerts, practiced vulnerability assessment, and
-                                built Tines and n8n workflows for phishing triage and threat intelligence.</p>
+                            <p>Investigated Sentinel and Sumo Logic lab alerts and built Tines and n8n workflows for phishing triage and threat intelligence. Logged more than 100 simulated intrusion attempts with Suricata, honeypots, and canary tokens.</p>
                         </div>
                     </article>
                 </div>
-            </div>
         </section>
-        <section class="section wrap about-layout" id="about">
-            <div>
-                <h2>About & capabilities</h2>
-                <p class="about-lead">I’m interested in the point where building software and understanding its risks
-                    become the same problem.</p>
+        <section class="about" id="about">
+            <div class="wrap">
+                <h2 class="sr-only">About and capabilities</h2>
+                <p class="about-lead">I’m interested in the point where building software and understanding its risks become
+                    the <span class="mark">same problem</span>.</p>
+                <div class="about-body">
                 <p>My background combines BS Software Engineering at Government College University, Faisalabad, with
                     internships, SOC training, and independent projects. I’m looking for an early-career role where I
                     can contribute, get thoughtful feedback, and deepen that work.</p>
@@ -213,12 +277,11 @@
                 <p class="community">Outside formal training, I’ve helped troubleshoot a Tines AI workflow in the
                     CyberHub SOC+ community, shared a threat-feed integration, and participated in US Cyber Games Season
                     V.</p>
-            </div>
-            <dl class="capabilities">
+                </div>
+                <dl class="capabilities">
                 <div>
                     <dt>Application engineering</dt>
-                    <dd>React, Next.js, TypeScript, JavaScript, Tailwind CSS, Prisma, PostgreSQL, Auth.js, Vitest, React
-                        Testing Library, axe-core</dd>
+                    <dd>React, Next.js, TypeScript, Tailwind CSS, FastAPI, ASP.NET Core, Prisma, PostgreSQL, Auth.js, Vitest, React Testing Library, axe-core</dd>
                 </div>
                 <div>
                     <dt>Security operations</dt>
@@ -236,11 +299,12 @@
                     </dd>
                 </div>
             </dl>
+            </div>
         </section>
-        <section class="section wrap learning">
+        <section class="learning wrap">
             <div class="section-title">
                 <h2>Professional learning</h2>
-                <p>Certificates and exercises that support<br>the work above.</p>
+                <p>Certificates and exercises that support the work above.</p>
             </div>
             <div class="certificate-list">
                 <article>
@@ -259,6 +323,13 @@
                 </article>
                 <article>
                     <div>
+                        <h3>Supervised Machine Learning</h3>
+                        <p>Regression and Classification · DeepLearning.AI and Stanford · Coursera · December 2025</p>
+                    </div><a class="inline-link" href="https://coursera.org/verify/A3TGAZ3NULWL" target="_blank"
+                        rel="noopener noreferrer">View credential</a>
+                </article>
+                <article>
+                    <div>
                         <h3>Fortinet cybersecurity fundamentals</h3>
                         <p>Course completions · Threat Landscape and Getting Started · 2025</p>
                     </div><a class="inline-link"
@@ -266,7 +337,7 @@
                         target="_blank" rel="noopener noreferrer">View credential</a>
                 </article>
             </div>
-            <details class="simulation-group simulation-group-featured">
+            <details class="simulation-group">
                 <summary>Cybersecurity job simulations <span>8 programs</span></summary>
                 <p>Self-paced virtual exercises through Forage. These are learning experiences, separate from
                     employment.</p>
@@ -316,7 +387,7 @@
                     </li>
                 </ul>
             </details>
-            <details class="simulation-group simulation-group-featured">
+            <details class="simulation-group">
                 <summary>Software & technology job simulations <span>6 programs</span></summary>
                 <p>Self-paced virtual exercises through Forage. These are learning experiences, separate from
                     employment.</p>
@@ -360,51 +431,36 @@
                 </ul>
             </details>
             <p class="learning-note">Additional learning includes the StationX cybersecurity course, CyberGen bootcamp,
-                and Sumo Logic training. The Sumo Logic Cloud SIEM certificate was issued in August 2025 with validity
-                through August 2026.</p><a class="inline-link"
+                and Sumo Logic training. I held the Sumo Logic Cloud SIEM certification from August 2025 to August 2026.</p><a class="inline-link"
                 href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Certfications" target="_blank"
                 rel="noopener noreferrer">Browse the learning evidence</a>
         </section>
-        <section class="resume-band" id="resumes">
-            <div class="wrap section">
-                <div class="section-title">
-                    <h2>Resumes</h2>
-                    <p>Choose the version that matches<br>the role you’re hiring for.</p>
-                </div>
-                <div class="resume-options">
-                    <article>
-                        <h3>Cybersecurity</h3>
-                        <p>SOC operations, detection engineering, incident response, and threat research.</p>
-                        <div><a class="button" href="resumes/Ali-Rayyan-Cybersecurity-Resume.pdf" download>Download
-                                PDF</a><a class="inline-link" href="resumes/Ali-Rayyan-Cybersecurity-Resume.docx"
-                                download>Editable Word copy</a></div>
-                    </article>
-                    <article>
-                        <h3>Software engineering</h3>
-                        <p>Frontend and full-stack development, AI integrations, accessible interfaces, and testing.</p>
-                        <div><a class="button" href="resumes/Ali-Rayyan-Software-Engineering-Resume.pdf"
-                                download>Download PDF</a><a class="inline-link"
-                                href="resumes/Ali-Rayyan-Software-Engineering-Resume.docx" download>Editable Word
-                                copy</a></div>
-                    </article>
-                </div>
-            </div>
+        <section class="resumes" id="resumes">
+            <h2 class="sr-only">Resumes</h2>
+            <a class="resume resume-security" href="resumes/Ali-Rayyan-Cybersecurity-Resume.pdf" download>
+                <strong>Cybersecurity resume</strong>
+                <span>SOC operations, detection engineering, incident response, and threat research.</span>
+                <em>Download PDF</em></a>
+            <a class="resume resume-software" href="resumes/Ali-Rayyan-Software-Engineering-Resume.pdf" download>
+                <strong>Software engineering resume</strong>
+                <span>Frontend and full-stack development, AI integrations, accessible interfaces, and testing.</span>
+                <em>Download PDF</em></a>
         </section>
-        <section class="wrap contact" id="contact">
-            <div>
+        <section class="contact" id="contact">
+            <div class="wrap">
                 <h2>Get in touch</h2>
                 <p>Open to software engineering and SOC roles. Email is the fastest way to reach me.</p>
+                <a class="contact-email" href="mailto:alirayyancyber@gmail.com">alirayyancyber<wbr>@gmail.com</a>
+                <div class="contact-actions"><button class="button" id="copy-email">Copy email address</button><span
+                        class="sr-only" id="copy-status" role="status"></span></div>
             </div>
-            <div><a class="inline-link" href="mailto:alirayyancyber@gmail.com">alirayyancyber@gmail.com</a><button
-                    class="copy-email" id="copy-email">Copy email address</button><span class="sr-only" id="copy-status"
-                    role="status"></span></div>
         </section>
     </main>
-    <footer class="wrap footer"><span>Ali Rayyan · Pakistan · <span id="year">2026</span></span>
+<footer class="footer"><div class="wrap"><span>Ali Rayyan · Pakistan · <span id="year">2026</span></span>
         <div><a href="https://github.com/aliray-yan" target="_blank" rel="noopener noreferrer">GitHub</a><a
                 href="https://www.linkedin.com/in/ali-rayyan-cybersecurity/" target="_blank"
                 rel="noopener noreferrer">LinkedIn</a><a href="#main">Back to top</a></div>
-    </footer>
+    </div></footer>
 </body>
 
 </html>

@@ -4,41 +4,48 @@
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <meta content="#f3f3f1" name="theme-color" />
+    <meta content="#06231b" name="theme-color" />
     <meta
-        content="Ali Rayyan, software engineering student and cybersecurity practitioner. Explore engineering projects, SOC investigations, internships, and evidence."
+        content="33 software, cybersecurity, and AI projects and labs by Ali Rayyan, each linked to its source code or evidence."
         name="description" />
     <meta content="Ali Rayyan | Software engineering &amp; cybersecurity" property="og:title" />
     <meta content="Engineering projects, defensive-security work, and practical learning." property="og:description" />
     <meta content="website" property="og:type" />
     <meta content="https://aliray-yan.github.io/Portfolio/images/img2.jpeg" property="og:image" />
-    <title>Project index — Ali Rayyan | Software engineering &amp; cybersecurity</title>
+    <link rel="canonical" href="https://aliray-yan.github.io/Portfolio/projects.html">
+    <meta property="og:url" content="https://aliray-yan.github.io/Portfolio/projects.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Project index | Ali Rayyan">
+    <meta name="twitter:description" content="33 software, cybersecurity, and AI projects and labs by Ali Rayyan, with source and evidence.">
+    <meta name="twitter:image" content="https://aliray-yan.github.io/Portfolio/images/img2.jpeg">
+    <title>Project index | Ali Rayyan</title>
     <link href="images/favicon.svg" rel="icon" type="image/svg+xml" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap"
         rel="stylesheet" />
-    <link href="style.css?v=20261030" rel="stylesheet" />
-    <script defer="" src="script.js?v=20261030"></script>
+    <link href="style.css?v=20261225b" rel="stylesheet" />
+    <script defer="" src="script.js?v=20261225b"></script>
+    <script>try { var t = localStorage.getItem("portfolio-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t } catch (e) { }</script>
     <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("js-fx"); setTimeout(function () { document.documentElement.classList.remove("js-fx") }, 3000) }</script>
-    <script src="fx/fx.js?v=20261030" defer></script>
+    <script src="fx/fx.js?v=20261225b" defer></script>
 </head>
 
 <body><a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <nav aria-label="Main navigation" class="wrap nav"><a class="brand" href="index.html">Ali Rayyan</a>
             <div class="nav-links" id="navigation"><a href="index.html#work">Work</a><a
-                    href="index.html#experience">Experience</a><a href="index.html#about">About</a><a
-                    href="index.html#resumes">Resumes</a><a href="mailto:alirayyancyber@gmail.com">Contact</a></div>
+                    href="index.html#evidence">Evidence</a><a href="index.html#experience">Experience</a><a href="index.html#about">About</a><a
+                    href="index.html#resumes">Resumes</a><a href="index.html#contact">Contact</a></div>
             <button aria-controls="navigation" aria-expanded="false" aria-label="Open navigation"
-                class="menu-toggle"><svg aria-hidden="true" viewbox="0 0 24 24">
+                class="menu-toggle"><svg aria-hidden="true" viewBox="0 0 24 24">
                     <path d="M4 8h16M4 16h16"></path>
                 </svg></button><button aria-label="Switch to dark theme" aria-pressed="false" class="theme-toggle"
                 title="Switch to dark theme" type="button"><svg aria-hidden="true" class="theme-icon theme-icon-moon"
-                    viewbox="0 0 24 24">
+                    viewBox="0 0 24 24">
                     <path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
-                </svg><svg aria-hidden="true" class="theme-icon theme-icon-sun" viewbox="0 0 24 24">
+                </svg><svg aria-hidden="true" class="theme-icon theme-icon-sun" viewBox="0 0 24 24">
                     <circle cx="12" cy="12" r="3.5"></circle>
                     <path
                         d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42">
@@ -46,12 +53,14 @@
                 </svg><span>Dark</span></button>
         </nav>
     </header>
-    <main class="wrap archive" id="main"><a class="back-link" href="index.html#work">Back to selected work</a>
+    <main class="archive" id="main">
         <div class="archive-title">
-            <h1>Project index</h1>
-            <p>All 19 public GitHub repositories and 8 documented lab projects. Scope notes distinguish complete
-                features, prototypes, and early foundations.</p>
+            <div class="wrap"><a class="inline-link" href="index.html#work">Back to selected work</a>
+                <h1>Project index</h1>
+                <p>Software, security tools, and documented labs. Each entry links to its source or evidence and says plainly whether it is finished, a prototype, or coursework.</p>
+            </div>
         </div>
+        <div class="wrap">
         <div class="project-controls">
             <div aria-label="Filter projects" class="filters" role="group"><button aria-pressed="true"
                     class="filter active" data-filter="all">All work</button><button aria-pressed="false" class="filter"
@@ -62,308 +71,434 @@
                     autocomplete="off" id="project-search" placeholder="Name, technology, or topic"
                     type="search" /></label>
         </div>
-        <p aria-live="polite" class="project-count" id="project-count" role="status">27 projects and lab collections</p>
+        <p aria-live="polite" class="project-count" id="project-count" role="status">33 projects and labs</p>
         <div class="project-list">
-            <article class="project-row has-image" data-category="cyber software">
-                <div class="project-heading"><img alt="SecureOps workbench dashboard preview" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/secureops-workbench.svg" width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main" rel="noopener noreferrer"
-                            target="_blank">SecureOps</a></h2>
-                    <p class="project-kind">SOC analyst workbench</p>
+            <article class="project-row has-image" data-category="cyber software"
+                data-keywords="python javascript soc siem jwt websocket sqlite">
+                <div class="project-heading"><img alt="SecureOps alert queue with demo data" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/secureops-alerts.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main" rel="noopener noreferrer"
+                                target="_blank">SecureOps</a></h2>
+                        <p class="project-kind">SOC analyst workbench</p>
+                    </div>
                 </div>
-                <p class="project-description">A full-stack workbench for alert triage, IOC enrichment, case management,
-                    playbooks, and report exports. Includes JWT roles, audit logging, WebSockets, and endpoint-alert
-                    ingestion.</p>
+                <p class="project-description">A full-stack workbench for alert triage, IOC enrichment from seven threat-intelligence services,
+                    case management, playbooks, and report exports. Includes role-based access, audit logging, and
+                    endpoint-alert ingestion.</p>
                 <p class="project-stack">React, FastAPI, SQLAlchemy</p>
             </article>
-            <article class="project-row has-image" data-category="software ai">
-                <div class="project-heading"><img alt="FlyRank portfolio CMS AI assistant interface" decoding="async"
-                        height="200" loading="lazy" src="images/projects/flyrank-ai-chat.jpg" width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" rel="noopener noreferrer"
-                            target="_blank">FlyRank engineering</a></h2>
-                    <p class="project-kind">Internship work</p>
+            <article class="project-row has-image" data-category="software ai"
+                data-keywords="react postgresql tailwind vercel authentication accessibility">
+                <div class="project-heading"><img alt="FlyRank portfolio CMS AI assistant interface" decoding="async" height="200" loading="lazy"
+                        src="images/projects/flyrank-ai-chat.jpg" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" rel="noopener noreferrer"
+                                target="_blank">FlyRank engineering</a></h2>
+                        <p class="project-kind">Internship work</p>
+                    </div>
                 </div>
-                <p class="project-description">Frontend AI engineering work: a portfolio CMS, a streaming assistant,
-                    accessible React components, and a controlled AI-prompting comparison.</p>
+                <p class="project-description">Frontend AI engineering work: a deployed portfolio CMS, a streaming assistant with three server-side
+                    tools, accessible React components, and a controlled AI-prompting comparison.
+                    <a class="demo-link" href="https://cyber-portfolio-cms.vercel.app/" rel="noopener noreferrer" target="_blank">Live demo</a></p>
                 <p class="project-stack">Next.js, TypeScript, Prisma</p>
             </article>
-            <article class="project-row has-image" data-category="cyber software">
-                <div class="project-heading"><img alt="IHADRS Windows endpoint-detection dashboard preview"
-                        decoding="async" height="200" loading="lazy" src="images/project-evidence/ihadrs-edr.svg"
-                        width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" rel="noopener noreferrer"
-                            target="_blank">IHADRS Windows EDR</a></h2>
-                    <p class="project-kind">Independent project</p>
+            <article class="project-row" data-category="cyber software"
+                data-keywords="soc detection machine learning scikit-learn">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" rel="noopener noreferrer"
+                                target="_blank">IHADRS Windows EDR</a></h2>
+                        <p class="project-kind">Independent project</p>
+                    </div>
                 </div>
-                <p class="project-description">Endpoint monitoring with rule-based and behavioral detection, response
-                    actions, and queued export to SecureOps. See the repository for platform requirements and
-                    limitations.</p>
+                <p class="project-description">Endpoint monitoring with 30 MITRE ATT&amp;CK-mapped rules, behavioral and correlation engines,
+                    response actions, and queued export to SecureOps. Covered by more than 390 automated tests.</p>
                 <p class="project-stack">Python, PyQt6, Windows</p>
             </article>
-            <article class="project-row" data-category="software">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Legacyx-Strangler-Fit-main"
-                            rel="noopener noreferrer" target="_blank">LegacyX</a></h2>
-                    <p class="project-kind">Architecture demonstration</p>
+            <article class="project-row" data-category="software"
+                data-keywords="c# java postgresql microservices docker">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Legacyx-Strangler-Fit-main" rel="noopener noreferrer"
+                                target="_blank">LegacyX</a></h2>
+                        <p class="project-kind">Architecture demonstration</p>
+                    </div>
                 </div>
-                <p class="project-description">A Strangler Fig modernization demo with retail service extraction,
-                    gateway cutover and rollback, and an additional aviation tenant. Aviation legacy mirroring remains
-                    incomplete.</p>
+                <p class="project-description">A Strangler Fig modernization demo with retail service extraction, gateway cutover and rollback, and
+                    an additional aviation tenant. Aviation legacy mirroring remains incomplete.</p>
                 <p class="project-stack">ASP.NET Core, Spring Boot, Kafka</p>
             </article>
-            <article class="project-row" data-category="software ai">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/astro-health"
-                            rel="noopener noreferrer" target="_blank">Astro Health</a></h2>
-                    <p class="project-kind">NASA Space Apps 2026 project</p>
+            <article class="project-row" data-category="software ai cyber"
+                data-keywords="python typescript sqlite machine learning computer vision">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/SentinelAI" rel="noopener noreferrer"
+                                target="_blank">SentinelAI</a></h2>
+                        <p class="project-kind">Final-year project, in development</p>
+                    </div>
                 </div>
-                <p class="project-description">A mission-health dashboard using simulated telemetry, personal baselines,
-                    and anomaly detection. NASA datasets inform the simulation; this is not a live biosensor system.</p>
+                <p class="project-description">A local application for reviewing video evidence of police interactions, with role-based review,
+                    audit trails, and encrypted media storage. Its video models are experimental and still miss events,
+                    so every finding goes to a human reviewer.</p>
+                <p class="project-stack">React, FastAPI, OpenCV</p>
+            </article>
+            <article class="project-row has-image" data-category="software ai"
+                data-keywords="python react typescript machine learning">
+                <div class="project-heading"><img alt="Astro Health dashboard explaining a simulated immune-index alert" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/astro-health.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/astro-health" rel="noopener noreferrer"
+                                target="_blank">Astro Health</a></h2>
+                        <p class="project-kind">NASA Space Apps 2026 project</p>
+                    </div>
+                </div>
+                <p class="project-description">A mission-health dashboard using simulated telemetry, personal baselines, and anomaly detection.
+                    NASA datasets inform the simulation; this is not a live biosensor system.</p>
                 <p class="project-stack">Next.js, FastAPI, scikit-learn</p>
             </article>
-            <article class="project-row" data-category="software ai">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/skinvision-ai"
-                            rel="noopener noreferrer" target="_blank">SkinVision AI</a></h2>
-                    <p class="project-kind">Experimental prototype</p>
+            <article class="project-row" data-category="software ai"
+                data-keywords="python react machine learning computer vision">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/skinvision-ai" rel="noopener noreferrer"
+                                target="_blank">SkinVision AI</a></h2>
+                        <p class="project-kind">Non-diagnostic prototype</p>
+                    </div>
                 </div>
-                <p class="project-description">A non-diagnostic skin-analysis prototype with image-quality checks and a
-                    recommendation flow. Classifier and detector modules currently use heuristic placeholders.</p>
+                <p class="project-description">A skin-analysis prototype with image-quality checks, a trained EfficientNet-B0 classifier, and a
+                    recommendation flow. The YOLOv8 lesion detector is experimental, with a validation mAP50 of 0.148.</p>
                 <p class="project-stack">Next.js, FastAPI, OpenCV</p>
             </article>
-            <article class="project-row" data-category="software">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Blueprint3d"
-                            rel="noopener noreferrer" target="_blank">Blueprint3D</a></h2>
-                    <p class="project-kind">Early-stage scaffold</p>
+            <article class="project-row" data-category="software"
+                data-keywords="typescript python express ocr postgresql">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Blueprint3d" rel="noopener noreferrer"
+                                target="_blank">Blueprint3D</a></h2>
+                        <p class="project-kind">Floor-plan editor</p>
+                    </div>
                 </div>
-                <p class="project-description">The foundation for a floor-plan-to-3D application. Current documented
-                    phase establishes the frontend, backend, and PostgreSQL database; the editor and 3D scene are
-                    planned.</p>
-                <p class="project-stack">React, TypeScript, Express</p>
+                <p class="project-description">Turns an architectural drawing into an editable draft, then lets you adjust walls, openings, and
+                    furniture in 2D and 3D. Automatic analysis is a starting point and needs review against the original
+                    drawing.</p>
+                <p class="project-stack">React, Three.js, OpenCV</p>
             </article>
-            <article class="project-row" data-category="software">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/templateforge-main"
-                            rel="noopener noreferrer" target="_blank">TemplateForge</a></h2>
-                    <p class="project-kind">Independent project</p>
+            <article class="project-row" data-category="software"
+                data-keywords="java javascript maven sonarqube github actions">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/cohort-10-java-19696-ali/tree/contact-management" rel="noopener noreferrer"
+                                target="_blank">Contact Management System</a></h2>
+                        <p class="project-kind">10Pearls Shine cohort assignment</p>
+                    </div>
                 </div>
-                <p class="project-description">A local visual website-template builder with a live canvas, responsive
-                    previews, content controls, undo/redo, local saving, and export workflows.</p>
-                <p class="project-stack">Next.js, TypeScript, Tailwind CSS</p>
+                <p class="project-description">Private address books with registration, search, and password management. Includes session security,
+                    JUnit and Mockito tests, and a CI pipeline that checks against SQL Server.</p>
+                <p class="project-stack">Spring Boot, React, SQL Server</p>
             </article>
-            <article class="project-row" data-category="software ai">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/frontend-coding-ai-agent-main"
-                            rel="noopener noreferrer" target="_blank">Frontend Coding AI Agent</a></h2>
-                    <p class="project-kind">Local desktop tool</p>
+            <article class="project-row" data-category="software"
+                data-keywords="android workmanager offline">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/SafeHaven" rel="noopener noreferrer"
+                                target="_blank">SafeHaven</a></h2>
+                        <p class="project-kind">Android app, first release</p>
+                    </div>
                 </div>
-                <p class="project-description">An offline frontend assistant with local GGUF inference, SQLite-backed
-                    retrieval, streamed responses, and project snapshots and rollback.</p>
-                <p class="project-stack">Electron, React, llama.cpp</p>
-            </article>
-            <article class="project-row has-image" data-category="cyber software">
-                <div class="project-heading"><img alt="IHADRS Mobile Android threat-defense interface" decoding="async"
-                        height="200" loading="lazy" src="images/ihadrs-mobile.jpeg" width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main"
-                            rel="noopener noreferrer" target="_blank">IHADRS Mobile</a></h2>
-                    <p class="project-kind">Android foundation</p>
-                </div>
-                <p class="project-description">An offline-first mobile threat-defense foundation with monitoring
-                    services, local storage, detection layers, and response orchestration. Advanced protection remains
-                    an extension point.</p>
+                <p class="project-description">A personal-safety app that sends an SOS by SMS with GPS location and keeps sharing updates until you
+                    end it. Incidents are saved on the phone first, so a lost connection does not lose the alert.</p>
                 <p class="project-stack">Kotlin, Jetpack Compose, Room</p>
             </article>
-            <article class="project-row has-image" data-category="software">
-                <div class="project-heading"><img alt="Java Mastery Android learning app preview" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/java-mastery.svg" width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/JavaLearningApp-main"
-                            rel="noopener noreferrer" target="_blank">Java Mastery</a></h2>
-                    <p class="project-kind">Learning application</p>
+            <article class="project-row" data-category="software"
+                data-keywords="react gsap">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/templateforge-main" rel="noopener noreferrer"
+                                target="_blank">TemplateForge</a></h2>
+                        <p class="project-kind">Independent project</p>
+                    </div>
                 </div>
-                <p class="project-description">An offline Android and web learning application with lessons, quizzes,
-                    coding labs, flashcards, capstones, and local progress tracking.</p>
+                <p class="project-description">A local website-template builder with 160 generated templates, a live canvas, responsive previews,
+                    undo/redo, and ZIP export.</p>
+                <p class="project-stack">Next.js, TypeScript, Tailwind CSS</p>
+            </article>
+            <article class="project-row" data-category="software ai"
+                data-keywords="typescript node sqlite rag llm">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/frontend-coding-ai-agent-main" rel="noopener noreferrer"
+                                target="_blank">Frontend Coding AI Agent</a></h2>
+                        <p class="project-kind">Local desktop tool</p>
+                    </div>
+                </div>
+                <p class="project-description">An offline frontend assistant with local GGUF inference, SQLite-backed retrieval, streamed
+                    responses, and project snapshots and rollback.</p>
+                <p class="project-stack">Electron, React, llama.cpp</p>
+            </article>
+            <article class="project-row has-image" data-category="cyber software"
+                data-keywords="android">
+                <div class="project-heading"><img alt="IHADRS Mobile Android threat-defense interface" decoding="async" height="200" loading="lazy"
+                        src="images/ihadrs-mobile.jpeg" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" rel="noopener noreferrer"
+                                target="_blank">IHADRS Mobile</a></h2>
+                        <p class="project-kind">Android foundation</p>
+                    </div>
+                </div>
+                <p class="project-description">An offline-first mobile threat-defense foundation with monitoring services, local storage, detection
+                    layers, and response orchestration. Advanced protection remains an extension point.</p>
+                <p class="project-stack">Kotlin, Jetpack Compose, Room</p>
+            </article>
+            <article class="project-row" data-category="software"
+                data-keywords="android java">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/JavaLearningApp-main" rel="noopener noreferrer"
+                                target="_blank">Java Mastery</a></h2>
+                        <p class="project-kind">Learning application</p>
+                    </div>
+                </div>
+                <p class="project-description">An offline Android app for learning Java, with 31 levels, 414 lessons, quizzes, coding drills, and
+                    multi-file capstone projects. Progress stays on the device.</p>
                 <p class="project-stack">Kotlin, Jetpack Compose</p>
             </article>
-            <article class="project-row has-image" data-category="software">
-                <div class="project-heading"><img alt=".NET Mastery learning platform preview" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/dotnet-mastery.svg" width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/dotnet-mastery-zero-to-advanced-main"
-                            rel="noopener noreferrer" target="_blank">.NET Mastery</a></h2>
-                    <p class="project-kind">Learning platform</p>
+            <article class="project-row" data-category="software"
+                data-keywords="postgresql jwt dotnet">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/dotnet-mastery-zero-to-advanced-main" rel="noopener noreferrer"
+                                target="_blank">.NET Mastery</a></h2>
+                        <p class="project-kind">Learning platform</p>
+                    </div>
                 </div>
-                <p class="project-description">A full-stack programming learning platform with exercises, learner
-                    progress, admin content management, and C# practice workflows.</p>
+                <p class="project-description">A full-stack learning platform with 26 levels, more than 600 quiz questions, an authenticated C#
+                    code runner, learner progress, and admin content management.</p>
                 <p class="project-stack">C#, ASP.NET Core, React</p>
             </article>
-            <article class="project-row has-image" data-category="software ai">
-                <div class="project-heading"><img alt="RAG AI Mastery learning platform preview" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/rag-ai-mastery.svg" width="320" />
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/rag-ai-mastery-main"
-                            rel="noopener noreferrer" target="_blank">RAG AI Mastery</a></h2>
-                    <p class="project-kind">Learning platform</p>
+            <article class="project-row" data-category="software ai"
+                data-keywords="typescript javascript postgresql llm retrieval">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/rag-ai-mastery-main" rel="noopener noreferrer"
+                                target="_blank">RAG AI Mastery</a></h2>
+                        <p class="project-kind">Learning platform</p>
+                    </div>
                 </div>
-                <p class="project-description">An AI and retrieval-augmented-generation learning platform with quizzes,
-                    coding labs, progress tracking, admin tools, and a local-first RAG playground.</p>
+                <p class="project-description">An AI and retrieval-augmented-generation learning platform with quizzes, coding labs, progress
+                    tracking, admin tools, and a local-first RAG playground.</p>
                 <p class="project-stack">React, Node.js, Prisma</p>
             </article>
             <article class="project-row" data-category="software">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/fire-alarm-simulation"
-                            rel="noopener noreferrer" target="_blank">Fire Alarm Simulation</a></h2>
-                    <p class="project-kind">Interactive simulation</p>
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/fire-alarm-simulation" rel="noopener noreferrer"
+                                target="_blank">Fire Alarm Simulation</a></h2>
+                        <p class="project-kind">Interactive simulation</p>
+                    </div>
                 </div>
-                <p class="project-description">An interactive Arduino fire-alarm circuit simulator. Source files
-                    demonstrate circuit-oriented UI behavior and simulation controls.</p>
+                <p class="project-description">An interactive Arduino fire-alarm circuit simulator. Source files demonstrate circuit-oriented UI
+                    behavior and simulation controls.</p>
                 <p class="project-stack">JavaScript, Vite</p>
             </article>
-            <article class="project-row" data-category="software ai">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Medical-Disease-Assistant-main"
-                            rel="noopener noreferrer" target="_blank">Medical Disease Assistant</a></h2>
-                    <p class="project-kind">Educational prototype</p>
+            <article class="project-row" data-category="software ai"
+                data-keywords="python machine learning jwt">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Medical-Disease-Assistant-main" rel="noopener noreferrer"
+                                target="_blank">Medical Disease Assistant</a></h2>
+                        <p class="project-kind">Educational prototype</p>
+                    </div>
                 </div>
-                <p class="project-description">A symptom-classification and appointment-management prototype with
-                    patient, doctor, and admin portals. Presented as an educational project, not a clinically validated
+                <p class="project-description">A symptom-classification and appointment-booking prototype with patient, doctor, and admin portals.
+                    Uses a Random Forest over 41 conditions. An educational project, not a clinically validated
                     diagnostic tool.</p>
                 <p class="project-stack">FastAPI, PostgreSQL, scikit-learn</p>
             </article>
             <article class="project-row" data-category="cyber labs">
-                <div>
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/Cyberster%20Internship"
-                            rel="noopener noreferrer" target="_blank">Cyberster Internship</a></h2>
-                    <p class="project-kind">Internship evidence</p>
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/Cyberster%20Internship" rel="noopener noreferrer"
+                                target="_blank">Cyberster Internship</a></h2>
+                        <p class="project-kind">Internship evidence</p>
+                    </div>
                 </div>
-                <p class="project-description">A repository of Cyberster internship work and supporting artifacts, with
-                    investigation and defensive-security exercises.</p>
+                <p class="project-description">A repository of Cyberster internship work and supporting artifacts, with investigation and
+                    defensive-security exercises.</p>
                 <p class="project-stack">SOC, incident response, forensics</p>
             </article>
             <article class="project-row" data-category="cyber labs">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio"
-                            rel="noopener noreferrer" target="_blank">Evidence Portfolio</a></h2>
-                    <p class="project-kind">Evidence collection</p>
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio" rel="noopener noreferrer"
+                                target="_blank">Evidence Portfolio</a></h2>
+                        <p class="project-kind">Evidence collection</p>
+                    </div>
                 </div>
-                <p class="project-description">Security lab reports, apprenticeship exercises, internship material,
-                    certifications, and learning evidence collected in one repository.</p>
+                <p class="project-description">Security lab reports, apprenticeship exercises, internship material, certifications, and learning
+                    evidence collected in one repository.</p>
                 <p class="project-stack">Reports, labs, certificates</p>
             </article>
             <article class="project-row" data-category="software">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/Portfolio" rel="noopener noreferrer"
-                            target="_blank">Portfolio website</a></h2>
-                    <p class="project-kind">Website source</p>
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Portfolio" rel="noopener noreferrer"
+                                target="_blank">Portfolio website</a></h2>
+                        <p class="project-kind">Website source</p>
+                    </div>
                 </div>
-                <p class="project-description">The source repository for my personal portfolio, connecting projects,
-                    experience, and professional links.</p>
+                <p class="project-description">The source repository for my personal portfolio, connecting projects, experience, and professional
+                    links.</p>
                 <p class="project-stack">HTML, CSS, JavaScript</p>
             </article>
             <article class="project-row" data-category="labs">
-                <div>
-                    <h2><a class="inline-link" href="https://github.com/aliray-yan/aliray-yan" rel="noopener noreferrer"
-                            target="_blank">GitHub profile</a></h2>
-                    <p class="project-kind">Profile repository</p>
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/aliray-yan" rel="noopener noreferrer"
+                                target="_blank">GitHub profile</a></h2>
+                        <p class="project-kind">Profile repository</p>
+                    </div>
                 </div>
-                <p class="project-description">The README and profile material for my GitHub account. A profile
-                    repository rather than an application.</p>
+                <p class="project-description">The README and profile material for my GitHub account. A profile repository rather than an
+                    application.</p>
                 <p class="project-stack">Profile documentation</p>
             </article>
-            <article class="project-row has-image" data-category="automation ai cyber labs">
-                <div class="project-heading"><img alt="n8n threat-feed automation workflow" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/n8n.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n"
-                            rel="noopener noreferrer" target="_blank">AI threat-feed automation</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+            <article class="project-row has-image" data-category="automation ai cyber labs"
+                data-keywords="automation soc">
+                <div class="project-heading"><img alt="n8n threat-feed automation workflow" decoding="async" height="200" loading="lazy"
+                        src="images/projects/n8n-workflow.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n" rel="noopener noreferrer"
+                                target="_blank">AI threat-feed automation</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">An n8n lab workflow that reads CVE feeds, produces AI-assisted summaries,
-                    and formats output for analyst review.</p>
+                <p class="project-description">An n8n lab workflow that reads CVE feeds, produces AI-assisted summaries, and formats output for
+                    analyst review.</p>
                 <p class="project-stack">n8n, GPT, RSS</p>
             </article>
-            <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="Tines phishing-email analysis workflow" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/Tines-Phishing-workflow.webp"
-                        width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Tines%20Phishing%20Email%20Analysis%20Automation"
-                            rel="noopener noreferrer" target="_blank">Phishing triage with Tines</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+            <article class="project-row has-image" data-category="cyber labs"
+                data-keywords="automation soc">
+                <div class="project-heading"><img alt="Tines phishing-email analysis workflow" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/Tines-Phishing-workflow.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Tines%20Phishing%20Email%20Analysis%20Automation" rel="noopener noreferrer"
+                                target="_blank">Phishing triage with Tines</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">A configured phishing-analysis story for .eml parsing, metadata
-                    extraction, and email-threat triage.</p>
+                <p class="project-description">A configured phishing-analysis story for .eml parsing, metadata extraction, and email-threat triage.</p>
                 <p class="project-stack">Tines, Elastic, Sublime Security</p>
             </article>
-            <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="Nessus vulnerability assessment dashboard" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/nessus.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Nessus%20Project"
-                            rel="noopener noreferrer" target="_blank">Nessus vulnerability assessment</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+            <article class="project-row" data-category="cyber labs"
+                data-keywords="siem soc">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Sentinel%20Deployment%20and%20Threat%20hunt" rel="noopener noreferrer"
+                                target="_blank">Microsoft Sentinel threat hunt</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">Lab vulnerability scanning and prioritization of findings by severity and
-                    remediation needs.</p>
+                <p class="project-description">A Sentinel workspace set up from scratch: connected log sources, wrote KQL detection rules, and
+                    investigated the resulting incidents.</p>
+                <p class="project-stack">Microsoft Sentinel, KQL, Azure</p>
+            </article>
+            <article class="project-row" data-category="cyber labs"
+                data-keywords="siem soc guardduty phishing">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Sumo%20Logic%20Labs" rel="noopener noreferrer"
+                                target="_blank">Cloud SIEM investigations</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
+                </div>
+                <p class="project-description">Sumo Logic lab work, including a simulated case that follows a phishing email through to stolen AWS
+                    credentials.</p>
+                <p class="project-stack">Sumo Logic, AWS CloudTrail</p>
+            </article>
+            <article class="project-row" data-category="cyber labs"
+                data-keywords="deception detection">
+                <div class="project-heading">
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Honeypot%20and%20Canary%20Token%20Monitoring" rel="noopener noreferrer"
+                                target="_blank">Honeypot and canary tokens</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
+                </div>
+                <p class="project-description">A Cowrie SSH honeypot and canary tokens, set up to record and alert on unauthorized access attempts.</p>
+                <p class="project-stack">Cowrie, Canarytokens, Kali Linux</p>
+            </article>
+            <article class="project-row has-image" data-category="cyber labs">
+                <div class="project-heading"><img alt="Nessus vulnerability assessment dashboard" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/nessus.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Nessus%20Project" rel="noopener noreferrer"
+                                target="_blank">Nessus vulnerability assessment</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
+                </div>
+                <p class="project-description">Lab vulnerability scanning and prioritization of findings by severity and remediation needs.</p>
                 <p class="project-stack">Nessus, CVSS</p>
             </article>
             <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="Nmap scanning and enumeration lab evidence" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/nmap.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Nmap%20Scan%20Project"
-                            rel="noopener noreferrer" target="_blank">Nmap scanning and enumeration</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+                <div class="project-heading"><img alt="Nmap scanning and enumeration lab evidence" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/nmap.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Nmap%20Scan%20Project" rel="noopener noreferrer"
+                                target="_blank">Nmap scanning and enumeration</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">Documented host discovery, port scanning, and service enumeration in a
-                    lab environment.</p>
+                <p class="project-description">Documented host discovery, port scanning, and service enumeration in a lab environment.</p>
                 <p class="project-stack">Nmap, network enumeration</p>
             </article>
             <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="Suricata IDS monitoring lab evidence" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/suricata.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Suricata%20Project"
-                            rel="noopener noreferrer" target="_blank">Suricata IDS monitoring</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+                <div class="project-heading"><img alt="Suricata IDS monitoring lab evidence" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/suricata.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Suricata%20Project" rel="noopener noreferrer"
+                                target="_blank">Suricata IDS monitoring</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">An IDS deployment and traffic-analysis exercise with supporting
-                    screenshots and investigation notes.</p>
+                <p class="project-description">An IDS deployment and traffic-analysis exercise with supporting screenshots and investigation notes.</p>
                 <p class="project-stack">Suricata, network monitoring</p>
             </article>
             <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="Phishing-email analysis evidence" decoding="async" height="200"
-                        loading="lazy" src="images/project-evidence/phishing.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Phishing%20Email%20Analysis"
-                            rel="noopener noreferrer" target="_blank">Phishing email investigation</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+                <div class="project-heading"><img alt="Phishing-email analysis evidence" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/phishing.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Phishing%20Email%20Analysis" rel="noopener noreferrer"
+                                target="_blank">Phishing email investigation</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">A documented phishing-email investigation covering suspicious indicators
-                    and analysis findings.</p>
+                <p class="project-description">A documented phishing-email investigation covering suspicious indicators and analysis findings.</p>
                 <p class="project-stack">Email headers, link analysis</p>
             </article>
             <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="OSINT and vulnerability analysis report preview" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/assi1.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Cyber%20Assignments/Day%204%20Assignment.pdf"
-                            rel="noopener noreferrer" target="_blank">OSINT and vulnerability analysis</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+                <div class="project-heading"><img alt="OSINT and vulnerability analysis report preview" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/assi1.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Cyber%20Assignments/Day%204%20Assignment.pdf" rel="noopener noreferrer"
+                                target="_blank">OSINT and vulnerability analysis</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">A cybersecurity assignment covering reconnaissance and vulnerability
-                    analysis, with a supporting report.</p>
+                <p class="project-description">A cybersecurity assignment covering reconnaissance and vulnerability analysis, with a supporting
+                    report.</p>
                 <p class="project-stack">OSINT, reconnaissance</p>
             </article>
             <article class="project-row has-image" data-category="cyber labs">
-                <div class="project-heading"><img alt="Web security scanning report preview" decoding="async"
-                        height="200" loading="lazy" src="images/project-evidence/assi2.webp" width="320" />
-                    <h2><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Cyber%20Assignments/Day%205%20Assignment.pdf"
-                            rel="noopener noreferrer" target="_blank">Web security scanning</a></h2>
-                    <p class="project-kind">Lab / learning exercise</p>
+                <div class="project-heading"><img alt="Web security scanning report preview" decoding="async" height="200" loading="lazy"
+                        src="images/project-evidence/assi2.webp" width="320" />
+                    <div>
+                        <h2><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Cyber%20Assignments/Day%205%20Assignment.pdf" rel="noopener noreferrer"
+                                target="_blank">Web security scanning</a></h2>
+                        <p class="project-kind">Lab / learning exercise</p>
+                    </div>
                 </div>
-                <p class="project-description">A documented web-security scanning assignment and analysis of findings.
-                </p>
+                <p class="project-description">A documented web-security scanning assignment and analysis of findings.</p>
                 <p class="project-stack">Web security, vulnerability assessment</p>
             </article>
         </div>
@@ -372,14 +507,14 @@
             <p>Try a different keyword or reset the filters.</p><button class="button" id="reset-filters">Show all
                 work</button>
         </div>
-        <p class="index-note">Repository inventory reviewed 16 October 2026. Source descriptions describe repository
-            scope; they are not claims of production deployment or independent performance validation.</p>
+        <p class="index-note">Last reviewed 25 December 2026. Descriptions cover what each repository contains. They do not claim production use or independently verified performance.</p>
+    </div>
     </main>
-    <footer class="wrap footer"><span>Ali Rayyan · Pakistan · <span id="year">2026</span></span>
+    <footer class="footer"><div class="wrap"><span>Ali Rayyan · Pakistan · <span id="year">2026</span></span>
         <div><a href="https://github.com/aliray-yan" rel="noopener noreferrer" target="_blank">GitHub</a><a
                 href="https://www.linkedin.com/in/ali-rayyan-cybersecurity/" rel="noopener noreferrer"
                 target="_blank">LinkedIn</a><a href="#main">Back to top</a></div>
-    </footer>
+    </div></footer>
 </body>
 
 </html>

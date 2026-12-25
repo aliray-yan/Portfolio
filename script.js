@@ -2,9 +2,7 @@
   'use strict';
   const menu = document.querySelector('.menu-toggle');
   const navigation = document.getElementById('navigation');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const themeToggle = document.querySelector('.theme-toggle');
-  const themeMeta = document.querySelector('meta[name="theme-color"]');
   const savedTheme = localStorage.getItem('portfolio-theme');
   if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;
   function syncThemeControl() {
@@ -16,7 +14,6 @@
     themeToggle.setAttribute('aria-pressed', String(dark));
     const text = themeToggle.querySelector('span');
     if (text) text.textContent = dark ? 'Light' : 'Dark';
-    if (themeMeta) themeMeta.setAttribute('content', dark ? '#101115' : '#f3f3f1');
   }
   syncThemeControl();
   themeToggle?.addEventListener('click', () => {
@@ -48,19 +45,7 @@
       else if (!event.shiftKey && document.activeElement === menu) { event.preventDefault(); first.focus(); }
     }
   });
-  matchMedia('(min-width: 541px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
-
-  if ('IntersectionObserver' in window) {
-    document.documentElement.classList.add('motion-ready');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        if (!reducedMotion.matches) entry.target.classList.add('is-entering');
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: .12 });
-    document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
-  }
+  matchMedia('(min-width: 861px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
   const search = document.getElementById('project-search');
   if (search) {
@@ -68,15 +53,16 @@
     const filters = [...document.querySelectorAll('.filter')];
     let category = 'all';
     function updateProjects() {
-      const query = search.value.trim().toLowerCase();
+      const terms = search.value.toLowerCase().split(/[\s,]+/).filter(Boolean);
       let count = 0;
       projects.forEach(project => {
         const matchesCategory = category === 'all' || project.dataset.category.split(' ').includes(category);
-        const matchesSearch = project.textContent.toLowerCase().includes(query);
+        const text = `${project.textContent} ${project.dataset.keywords || ''}`.toLowerCase();
+        const matchesSearch = terms.every(term => text.includes(term));
         project.hidden = !(matchesCategory && matchesSearch);
         if (!project.hidden) count++;
       });
-      document.getElementById('project-count').textContent = `${count} of ${projects.length} projects and lab collections`;
+      document.getElementById('project-count').textContent = `${count} of ${projects.length} projects and labs`;
       document.getElementById('empty-state').hidden = count !== 0;
     }
     filters.forEach(button => button.addEventListener('click', () => {
