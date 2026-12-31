@@ -4,19 +4,19 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#06231b">
+    <meta name="theme-color" content="#ffb62e">
     <meta name="description"
         content="Ali Rayyan, software engineering student and cybersecurity practitioner. Explore engineering projects, SOC investigations, internships, and evidence.">
     <meta property="og:title" content="Ali Rayyan | Software engineering & cybersecurity">
     <meta property="og:description" content="Engineering projects, defensive-security work, and practical learning.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://aliray-yan.github.io/Portfolio/images/img2.jpeg">
+    <meta property="og:image" content="https://aliray-yan.github.io/Portfolio/images/share-card.jpg">
     <link rel="canonical" href="https://aliray-yan.github.io/Portfolio/">
     <meta property="og:url" content="https://aliray-yan.github.io/Portfolio/">
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ali Rayyan | Software engineering &amp; cybersecurity">
     <meta name="twitter:description" content="Engineering projects, defensive-security work, and practical learning.">
-    <meta name="twitter:image" content="https://aliray-yan.github.io/Portfolio/images/img2.jpeg">
+    <meta name="twitter:image" content="https://aliray-yan.github.io/Portfolio/images/share-card.jpg">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -40,20 +40,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Mona+Sans:wdth,wght@75..125,200..900&display=swap"
         rel="stylesheet">
-    <link rel="preload" as="image" href="images/ali-cutout.webp" imagesrcset="images/ali-cutout-720.webp 720w, images/ali-cutout.webp 1280w" imagesizes="(max-width: 760px) 108vw, 48vw" type="image/webp">
-    <link rel="stylesheet" href="style.css?v=20261225b">
-    <script src="script.js?v=20261225b" defer></script>
+    <link rel="stylesheet" href="style.css?v=20261231">
+    <script src="script.js?v=20261231" defer></script>
     <script>try { var t = localStorage.getItem("portfolio-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t } catch (e) { }</script>
     <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("js-fx"); setTimeout(function () { document.documentElement.classList.remove("js-fx") }, 3000) }</script>
-    <script src="fx/fx.js?v=20261225b" defer></script>
+    <script src="fx/fx.js?v=20261231" defer></script>
 </head>
 
 <body><a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#home">Ali Rayyan</a>
-            <div class="nav-links" id="navigation"><a href="#work">Work</a><a href="#evidence">Evidence</a><a href="#experience">Experience</a><a
+            <div class="nav-links" id="navigation"><a href="#work">Work</a><a href="#everything">Everything</a><a href="#evidence">Evidence</a><a href="#experience">Experience</a><a
                     href="#about">About</a><a href="#resumes">Resumes</a><a
                     href="#contact">Contact</a></div><button class="menu-toggle"
                 aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24"
@@ -71,116 +70,152 @@
         </nav>
     </header>
     <main id="main">
-        <section class="hero" id="home">
-            <h1 class="hero-name"><span class="hero-word hero-first">Ali</span> <span class="hero-figure"><img
-                        src="images/ali-cutout.webp" srcset="images/ali-cutout-720.webp 720w, images/ali-cutout.webp 1280w"
-                        sizes="(max-width: 760px) 108vw, 48vw" alt="" width="1280" height="1470"
-                        fetchpriority="high"></span> <span class="hero-word hero-last">Rayyan</span></h1>
-            <div class="hero-copy">
-                <p class="hero-role">I build software, and I <span class="mark">investigate</span> how it gets attacked.</p>
-                <p class="hero-intro">Software engineering student at GCUF in Pakistan, graduating in 2027. Open to software
-                    engineering and cybersecurity roles.</p>
-                <div class="hero-actions"><a class="button" href="#work">See selected work</a><a class="inline-link"
-                        href="#resumes">Get my resume</a></div>
-            </div>
-        </section>
-        <section class="work" id="work">
-            <div class="wrap section-title">
-                <h2>Selected work</h2>
-                <p>Software I built, systems I investigated, and a source link for every one.</p>
-            </div>
-            <article class="case case-flyrank">
-                <div class="case-image"><img src="images/projects/flyrank-ai-chat.jpg"
-                        alt="The FlyRank portfolio site with its AI assistant answering a question about projects" width="1920" height="1080"
-                        loading="lazy"></div>
-                <div class="case-copy">
-                    <h3>FlyRank portfolio CMS</h3>
-                    <p class="project-kind">Frontend AI engineering internship, 2026</p>
-                    <p>A full-stack portfolio with content management and a streaming AI assistant. I built CRUD
-                        workflows, authentication, media uploads, and three server-side tools the assistant uses to search
-                        projects, chart skills, and draft introductions.</p>
-                    <p class="case-detail"><strong>Engineering focus</strong>Next.js, TypeScript, Prisma and PostgreSQL.
-                        Input validation, role-based access, stream recovery, and accessible component testing.</p>
-                    <div class="case-links"><a class="button" href="https://cyber-portfolio-cms.vercel.app/" target="_blank" rel="noopener noreferrer">Open the
-                            live demo</a><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" target="_blank" rel="noopener noreferrer">Code and
-                            documentation</a></div>
+        <div class="ground">
+            <svg class="cord" data-cord="trail" aria-hidden="true"><path /></svg>
+            <section class="hero" id="home">
+                <h1>Ali Rayyan</h1>
+                <div class="print" id="print"><img src="images/print.webp" alt="" width="858" height="1144" fetchpriority="high"></div>
+                <p class="print-label" id="print-label" aria-hidden="true"></p>
+                <div class="hero-copy">
+                    <p class="hero-role">I build software, and I investigate how it gets attacked.</p>
+                    <p>Software engineering student at GCUF in Pakistan, graduating in 2027. Every tile on the print is a real project or lab.</p>
+                    <div class="hero-actions"><a class="button" href="#work">See the work</a><a class="inline-link" href="#resumes">Get my resume</a></div>
                 </div>
-            </article>
-            <div class="suite">
-                <article class="case case-secureops">
-                    <div class="case-copy">
+                <form class="picker" id="picker" role="search">
+                    <label for="role">What are you hiring for?</label>
+                    <div class="picker-field"><input id="role" type="text" placeholder="SOC analyst" autocomplete="off" maxlength="60"><button type="submit" aria-label="Show matching projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg></button></div>
+                    <p>Or try <button type="button" data-role="Frontend developer">Frontend</button><button type="button" data-role="AI engineer">AI</button><button type="button" data-role="Android developer">Android</button></p>
+                </form>
+            </section>
+            <section class="trail" id="work">
+                <div class="trail-head">
+                    <h2 id="trail-title" tabindex="-1">Follow the evidence</h2>
+                    <p id="trail-note" aria-live="polite">Five projects worth opening first. Each one links to its source.</p>
+                    <button class="button" id="trail-reset" type="button" hidden>Show featured work</button>
+                </div>
+                <div class="stops" id="featured">
+                <article class="stop stop-wide">
+                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><path d="M9 12a3 3 0 0 1 3-3h24a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H23l-9 8v-8h-2a3 3 0 0 1-3-3z" fill="#ff5a36"/><path d="M16 17h16M16 23h9" fill="none" stroke="#fffdf6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                    <div class="stop-copy">
+                        <h3>FlyRank portfolio CMS</h3>
+                        <p class="project-kind">Frontend AI engineering internship, 2026</p>
+                        <p>A full-stack portfolio with content management and a streaming AI assistant. I built CRUD workflows, authentication, media uploads, and three server-side tools the assistant uses to search projects, chart skills, and draft introductions.</p>
+                        <p class="case-detail"><strong>Engineering focus</strong>Next.js, TypeScript, Prisma and PostgreSQL. Input validation, role-based access, stream recovery, and accessible component testing.</p>
+                        <div class="case-links"><a class="button" href="https://cyber-portfolio-cms.vercel.app/" target="_blank" rel="noopener noreferrer">Open the live demo</a><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" target="_blank" rel="noopener noreferrer">Code and documentation</a></div>
+                    </div>
+                    <div class="screen"><img src="images/projects/flyrank-ai-chat.jpg" alt="The FlyRank portfolio site with its AI assistant answering a question about projects" width="1920" height="1080" loading="lazy"></div>
+                </article>
+                <article class="stop stop-wide">
+                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#08291f"/><rect x="11" y="11" width="26" height="5" rx="1.5" fill="#bdf0d3"/><rect x="11" y="32" width="18" height="5" rx="1.5" fill="#bdf0d3"/><rect x="13" y="21.5" width="14" height="5" rx="1.5" fill="#fffdf6"/><path d="M8 18.6h32v10.8H8z" fill="none" stroke="#ffb62e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                    <div class="stop-copy">
                         <h3>SecureOps</h3>
                         <p class="project-kind">Independent security software</p>
-                        <p>A workbench where a SOC analyst can triage alerts, enrich indicators, run playbooks, and carry a
-                            case through to a report. It accepts endpoint alerts from IHADRS through its own ingestion API.</p>
-                        <p class="case-detail"><strong>Engineering focus</strong>React, FastAPI and SQLAlchemy. Role-based
-                            access, audit logs, live WebSocket alerts, and adapters for seven threat-intelligence
-                            services.</p>
-                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main"
-                                target="_blank" rel="noopener noreferrer">SecureOps repository</a></div>
+                        <p>A workbench where a SOC analyst can triage alerts, enrich indicators, run playbooks, and carry a case through to a report. It accepts endpoint alerts from IHADRS through its own ingestion API.</p>
+                        <p class="case-detail"><strong>Engineering focus</strong>React, FastAPI and SQLAlchemy. Role-based access, audit logs, live WebSocket alerts, and adapters for seven threat-intelligence services.</p>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main" target="_blank" rel="noopener noreferrer">SecureOps repository</a></div>
                     </div>
-                    <figure>
-                        <div class="case-image"><img src="images/projects/secureops-playbooks.webp"
-                                alt="The SecureOps playbook builder with an editable brute-force response workflow"
-                                width="1600" height="956" loading="lazy"></div>
-                        <figcaption>The playbook builder, running locally with demo data.</figcaption>
-                    </figure>
+                    <figure class="screen"><img src="images/projects/secureops-playbooks.webp" alt="The SecureOps playbook builder with an editable brute-force response workflow" width="1600" height="956" loading="lazy"><figcaption>The playbook builder, running locally with demo data.</figcaption></figure>
                 </article>
-                <div class="wrap suite-pair">
-                    <article class="case-edr">
+                <article class="stop stop-text">
+                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ff5a36"/><rect x="8" y="10" width="32" height="22" rx="3" fill="#08291f"/><path d="M12 22h6l3-6 5 11 3-5h7" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="18" y="35" width="12" height="4" rx="1.5" fill="#08291f"/></svg></div>
+                    <div class="stop-copy">
                         <h3>IHADRS Windows EDR</h3>
                         <p class="project-kind">Independent security software</p>
-                        <p>An endpoint-detection tool that watches processes, files, the registry, and network activity on
-                            Windows, then explains what it flagged.</p>
-                        <p>It ships with 30 detection rules mapped to MITRE ATT&amp;CK, behavioral and correlation engines,
-                            and more than 390 automated tests. Alerts queue locally and retry until SecureOps receives them.</p>
-                        <p class="case-detail"><strong>Engineering focus</strong>Python, PyQt6 and a REST API. Rule engine,
-                            Isolation Forest baseline, and response actions.</p>
-                        <div class="case-links"><a class="inline-link"
-                                href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank" rel="noopener noreferrer">IHADRS repository</a></div>
-                    </article>
-                    <article class="case-mobile">
-                        <div class="phone"><img src="images/ihadrs-mobile.jpeg"
-                                alt="IHADRS Mobile dashboard showing protection status and advice" loading="lazy" width="360"
-                                height="800"></div>
-                        <div>
-                            <h3>IHADRS Mobile</h3>
-                            <p class="project-kind">Android project foundation</p>
-                            <p>An offline-first mobile threat-defense foundation with local monitoring, detection layers, and
-                                response orchestration.</p>
-                            <p class="case-detail">Kotlin, Jetpack Compose, Room, WorkManager</p>
-                            <div class="case-links"><a class="inline-link"
-                                    href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" target="_blank" rel="noopener noreferrer">View Android
-                                    project</a></div>
-                        </div>
-                    </article>
+                        <p>An endpoint-detection tool that watches processes, files, the registry, and network activity on Windows, then explains what it flagged.</p>
+                        <p>It ships with 30 detection rules mapped to MITRE ATT&amp;CK, behavioral and correlation engines, and more than 390 automated tests. Alerts queue locally and retry until SecureOps receives them.</p>
+                    </div>
+                    <div class="stop-side">
+                        <p class="case-detail"><strong>Engineering focus</strong>Python, PyQt6 and a REST API. Rule engine, Isolation Forest baseline, and response actions.</p>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank" rel="noopener noreferrer">IHADRS repository</a></div></div>
+                </article>
+                <article class="stop stop-phone">
+                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffb62e"/><rect x="13" y="7" width="22" height="34" rx="4" fill="#08291f"/><path d="M24 14l7 2.500v6c0 5-3 7.8-7 9.5-4-1.7-7-4.5-7-9.500v-6z" fill="#fffdf6"/><rect x="21" y="35.5" width="6" height="2" rx="1.5" fill="#ffb62e"/></svg></div>
+                    <div class="stop-copy">
+                        <h3>IHADRS Mobile</h3>
+                        <p class="project-kind">Android project foundation</p>
+                        <p>An offline-first mobile threat-defense foundation with local monitoring, detection layers, and response orchestration.</p>
+                        <p class="case-detail"><strong>Built with</strong>Kotlin, Jetpack Compose, Room, WorkManager</p>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" target="_blank" rel="noopener noreferrer">View Android project</a></div>
+                    </div>
+                    <div class="phone"><img src="images/ihadrs-mobile.jpeg" alt="IHADRS Mobile dashboard showing protection status and advice" loading="lazy" width="360" height="800"></div>
+                </article>
+                <article class="stop stop-wide">
+                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#86ccff"/><circle cx="14" cy="34" r="4.2" fill="#ff5a36"/><path d="M11 21a16 16 0 0 1 16 16M11 11a26 26 0 0 1 26 26" fill="none" stroke="#08291f" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" /></svg></div>
+                    <div class="stop-copy">
+                        <h3>From CVE feeds to analyst summaries</h3>
+                        <p class="project-kind">SOC apprenticeship lab</p>
+                        <p>I built an n8n workflow that reads vulnerability RSS feeds, uses GPT to summarize the findings, and formats the output for review. The lab explores how automation can support an analyst’s daily research.</p>
+                        <p class="case-detail"><strong>Related work</strong>Phishing-email parsing and triage with Elastic SIEM, a Tines story, and Sublime Security.</p>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n" target="_blank" rel="noopener noreferrer">Inspect the workflow</a></div>
+                    </div>
+                    <div class="screen screen-pad"><img src="images/projects/n8n-workflow.webp" alt="The n8n workflow: an RSS reader feeds a language-model step, which passes its summary to a formatting step" width="865" height="410" loading="lazy"></div>
+                </article>
+                </div>
+                <div class="stops" id="matches" hidden></div>
+            </section>
+        </div>
+        <section class="everything" id="everything">
+            <div class="wrap everything-head">
+                <h2>Everything, laid flat</h2>
+                <p>33 projects and labs. The lines show what they really share. Press a tile to open its source.</p>
+            </div>
+            <div class="wrap board" id="board">
+                <svg class="ties" aria-hidden="true"></svg>
+                <div class="tiles">
+                    <h3>Security tools</h3>
+                    <a class="tile" id="p0" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/secureops-main" target="_blank" rel="noopener noreferrer" data-i="0" data-kind="SOC analyst workbench" data-stack="React, FastAPI, SQLAlchemy" data-kw="python javascript soc siem jwt websocket sqlite cyber software" data-desc="A full-stack workbench for alert triage, IOC enrichment from seven threat-intelligence services, case management, playbooks, and report exports. Includes role-based access, audit logging, and endpoint-alert ingestion."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#08291f"/><rect x="11" y="11" width="26" height="5" rx="1.5" fill="#bdf0d3"/><rect x="11" y="32" width="18" height="5" rx="1.5" fill="#bdf0d3"/><rect x="13" y="21.5" width="14" height="5" rx="1.5" fill="#fffdf6"/><path d="M8 18.6h32v10.8H8z" fill="none" stroke="#ffb62e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">SecureOps</span></a>
+                    <a class="tile" id="p2" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank" rel="noopener noreferrer" data-i="2" data-kind="Independent project" data-stack="Python, PyQt6, Windows" data-kw="soc detection machine learning scikit-learn cyber software" data-desc="Endpoint monitoring with 30 MITRE ATT&amp;CK-mapped rules, behavioral and correlation engines, response actions, and queued export to SecureOps. Covered by more than 390 automated tests."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ff5a36"/><rect x="8" y="10" width="32" height="22" rx="3" fill="#08291f"/><path d="M12 22h6l3-6 5 11 3-5h7" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="18" y="35" width="12" height="4" rx="1.5" fill="#08291f"/></svg><span class="sr-only">IHADRS Windows EDR</span></a>
+                    <a class="tile" id="p12" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" target="_blank" rel="noopener noreferrer" data-i="12" data-kind="Android foundation" data-stack="Kotlin, Jetpack Compose, Room" data-kw="android cyber software" data-desc="An offline-first mobile threat-defense foundation with monitoring services, local storage, detection layers, and response orchestration. Advanced protection remains an extension point."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffb62e"/><rect x="13" y="7" width="22" height="34" rx="4" fill="#08291f"/><path d="M24 14l7 2.500v6c0 5-3 7.8-7 9.5-4-1.7-7-4.5-7-9.500v-6z" fill="#fffdf6"/><rect x="21" y="35.5" width="6" height="2" rx="1.5" fill="#ffb62e"/></svg><span class="sr-only">IHADRS Mobile</span></a>
+                    <a class="tile" id="p4" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/SentinelAI" target="_blank" rel="noopener noreferrer" data-i="4" data-kind="Final-year project, in development" data-stack="React, FastAPI, OpenCV" data-kw="python typescript sqlite machine learning computer vision software ai cyber" data-desc="A local application for reviewing video evidence of police interactions, with role-based review, audit trails, and encrypted media storage. Its video models are experimental and still miss events, so every finding goes to a human reviewer."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#86ccff"/><rect x="8" y="14" width="23" height="20" rx="4" fill="#08291f"/><path d="M33 21l8-5v16l-8-5z" fill="#08291f"/><circle cx="19.5" cy="24" r="6" fill="#fffdf6"/><circle cx="19.5" cy="24" r="2.6" fill="#ff5a36"/></svg><span class="sr-only">SentinelAI</span></a>
+                    <h3>Apps</h3>
+                    <a class="tile" id="p1" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/FlyRank" target="_blank" rel="noopener noreferrer" data-i="1" data-kind="Internship work" data-stack="Next.js, TypeScript, Prisma" data-kw="react postgresql tailwind vercel authentication accessibility software ai" data-desc="Frontend AI engineering work: a deployed portfolio CMS, a streaming assistant with three server-side tools, accessible React components, and a controlled AI-prompting comparison."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><path d="M9 12a3 3 0 0 1 3-3h24a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H23l-9 8v-8h-2a3 3 0 0 1-3-3z" fill="#ff5a36"/><path d="M16 17h16M16 23h9" fill="none" stroke="#fffdf6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">FlyRank engineering</span></a>
+                    <a class="tile" id="p8" href="https://github.com/aliray-yan/cohort-10-java-19696-ali/tree/contact-management" target="_blank" rel="noopener noreferrer" data-i="8" data-kind="10Pearls Shine cohort assignment" data-stack="Spring Boot, React, SQL Server" data-kw="java javascript maven sonarqube github actions software" data-desc="Private address books with registration, search, and password management. Includes session security, JUnit and Mockito tests, and a CI pipeline that checks against SQL Server."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><circle cx="20" cy="17" r="7" fill="#12a06f"/><path d="M8 38a12 12 0 0 1 24 0z" fill="#12a06f"/><path d="M35 14h5M35 22h5M37 30h3" fill="none" stroke="#08291f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Contact Management System</span></a>
+                    <a class="tile" id="p9" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/SafeHaven" target="_blank" rel="noopener noreferrer" data-i="9" data-kind="Android app, first release" data-stack="Kotlin, Jetpack Compose, Room" data-kw="android workmanager offline software" data-desc="A personal-safety app that sends an SOS by SMS with GPS location and keeps sharing updates until you end it. Incidents are saved on the phone first, so a lost connection does not lose the alert."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#12a06f"/><path d="M24 8 41 23h-4.500v16h-25V23H7z" fill="#fffdf6"/><path d="M24 35l-7.3-7.200a4.6 4.6 0 0 1 7.3-5.3 4.6 4.6 0 0 1 7.3 5.300z" fill="#ff5a36"/></svg><span class="sr-only">SafeHaven</span></a>
+                    <a class="tile" id="p10" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/templateforge-main" target="_blank" rel="noopener noreferrer" data-i="10" data-kind="Independent project" data-stack="Next.js, TypeScript, Tailwind CSS" data-kw="react gsap software" data-desc="A local website-template builder with 160 generated templates, a live canvas, responsive previews, undo/redo, and ZIP export."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><rect x="9" y="9" width="30" height="9" rx="1.5" fill="#ff5a36"/><rect x="9" y="21" width="12" height="18" rx="1.5" fill="#08291f"/><rect x="24" y="21" width="15" height="8" rx="1.5" fill="#ffb62e"/><rect x="24" y="32" width="15" height="7" rx="1.5" fill="#12a06f"/></svg><span class="sr-only">TemplateForge</span></a>
+                    <a class="tile" id="p7" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Blueprint3d" target="_blank" rel="noopener noreferrer" data-i="7" data-kind="Floor-plan editor" data-stack="React, Three.js, OpenCV" data-kw="typescript python express ocr postgresql software" data-desc="Turns an architectural drawing into an editable draft, then lets you adjust walls, openings, and furniture in 2D and 3D. Automatic analysis is a starting point and needs review against the original drawing."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#2b59ff"/><path d="M9 9h30v30H27M19 39H9V9M9 25h9M26 25h13M26 9v9" fill="none" stroke="#fffdf6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Blueprint3D</span></a>
+                    <a class="tile" id="p3" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Legacyx-Strangler-Fit-main" target="_blank" rel="noopener noreferrer" data-i="3" data-kind="Architecture demonstration" data-stack="ASP.NET Core, Spring Boot, Kafka" data-kw="c# java postgresql microservices docker software" data-desc="A Strangler Fig modernization demo with retail service extraction, gateway cutover and rollback, and an additional aviation tenant. Aviation legacy mirroring remains incomplete."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffb62e"/><rect x="9" y="19" width="20" height="20" rx="2" fill="#08291f"/><rect x="20" y="9" width="19" height="19" rx="2" fill="#fffdf6"/><path d="M26 22.5 33 15M27.5 14.800H33.200V20.5" fill="none" stroke="#12a06f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">LegacyX</span></a>
+                    <a class="tile" id="p16" href="https://github.com/aliray-yan/fire-alarm-simulation" target="_blank" rel="noopener noreferrer" data-i="16" data-kind="Interactive simulation" data-stack="React, Vite" data-kw=" software" data-desc="An interactive Arduino fire-alarm circuit simulator. Source files demonstrate circuit-oriented UI behavior and simulation controls."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ff5a36"/><path d="M25 6c2 8 11 11 11 21a12 12 0 0 1-24 1c0-6 4-8 5-13 3 1.5 4 4 4 6 3-3 5-8 4-15z" fill="#ffb62e"/><path d="M24.5 24c1 4 5 5 5 9.500a5.5 5.5 0 0 1-11 0c0-4 4.5-5 6-9.500z" fill="#fffdf6"/></svg><span class="sr-only">Fire Alarm Simulation</span></a>
+                    <a class="tile" id="p20" href="https://github.com/aliray-yan/Portfolio" target="_blank" rel="noopener noreferrer" data-i="20" data-kind="Website source" data-stack="HTML, CSS, JavaScript" data-kw=" software" data-desc="The source repository for my personal portfolio, connecting projects, experience, and professional links."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#12a06f"/><path d="M12 33c0-14 1-22 12-22s12 9 11 20M18 38c1-8-1-19 6-19s6 9 5 17M24 26c0 5 0 9-1 13" fill="none" stroke="#fffdf6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Portfolio website</span></a>
+                    <h3>AI</h3>
+                    <a class="tile" id="p11" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/frontend-coding-ai-agent-main" target="_blank" rel="noopener noreferrer" data-i="11" data-kind="Local desktop tool" data-stack="Electron, React, llama.cpp" data-kw="typescript node sqlite rag llm software ai" data-desc="An offline frontend assistant with local GGUF inference, SQLite-backed retrieval, streamed responses, and project snapshots and rollback."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#08291f"/><path d="M16 14 7 24l9 10M32 14l9 10-9 10" fill="none" stroke="#ffb62e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M27 11l-6 26" fill="none" stroke="#fffdf6" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Frontend Coding AI Agent</span></a>
+                    <a class="tile" id="p5" href="https://github.com/aliray-yan/astro-health" target="_blank" rel="noopener noreferrer" data-i="5" data-kind="NASA Space Apps 2026 project" data-stack="Next.js, FastAPI, scikit-learn" data-kw="python react typescript machine learning software ai" data-desc="A mission-health dashboard using simulated telemetry, personal baselines, and anomaly detection. NASA datasets inform the simulation; this is not a live biosensor system."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#08291f"/><circle cx="24" cy="24" r="10.5" fill="#ffb62e"/><ellipse cx="24" cy="24" rx="18.5" ry="5.5" transform="rotate(-24 24 24)" fill="none" stroke="#fffdf6" stroke-width="3"/><path d="M14.2 20.500A10.5 10.5 0 0 1 33.2 19L15 27.200z" fill="#ffb62e"/></svg><span class="sr-only">Astro Health</span></a>
+                    <a class="tile" id="p6" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/skinvision-ai" target="_blank" rel="noopener noreferrer" data-i="6" data-kind="Non-diagnostic prototype" data-stack="Next.js, FastAPI, OpenCV" data-kw="python react machine learning computer vision software ai" data-desc="A skin-analysis prototype with image-quality checks, a trained EfficientNet-B0 classifier, and a recommendation flow. The YOLOv8 lesion detector is experimental, with a validation mAP50 of 0.148."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#bdf0d3"/><path d="M10 17v-7h7M31 10h7v7M38 31v7h-7M17 38h-7v-7" fill="none" stroke="#08291f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="24" r="8" fill="#ff5a36"/><circle cx="26.5" cy="22" r="2.4" fill="#08291f"/></svg><span class="sr-only">SkinVision AI</span></a>
+                    <a class="tile" id="p15" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/rag-ai-mastery-main" target="_blank" rel="noopener noreferrer" data-i="15" data-kind="Learning platform" data-stack="React, Node.js, Prisma" data-kw="typescript javascript postgresql llm retrieval software ai" data-desc="An AI and retrieval-augmented-generation learning platform with quizzes, coding labs, progress tracking, admin tools, and a local-first RAG playground."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#bdf0d3"/><rect x="10" y="8" width="20" height="25" rx="2" fill="#fffdf6"/><path d="M15 15h10M15 21h7" fill="none" stroke="#08291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="29" cy="28" r="7.5" fill="#ffb62e" stroke="#08291f" stroke-width="3.4"/><path d="M35 34l5 5.5" fill="none" stroke="#08291f" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">RAG AI Mastery</span></a>
+                    <a class="tile" id="p17" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/Medical-Disease-Assistant-main" target="_blank" rel="noopener noreferrer" data-i="17" data-kind="Educational prototype" data-stack="FastAPI, PostgreSQL, scikit-learn" data-kw="python machine learning jwt software ai" data-desc="A symptom-classification and appointment-booking prototype with patient, doctor, and admin portals. Uses a Random Forest over 41 conditions. An educational project, not a clinically validated diagnostic tool."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><rect x="19" y="8" width="10" height="32" rx="2" fill="#ff5a36"/><rect x="8" y="19" width="32" height="10" rx="2" fill="#ff5a36"/><path d="M13 24h6l3-5 4 10 3-5h6" fill="none" stroke="#fffdf6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Medical Disease Assistant</span></a>
+                    <h3>Learning</h3>
+                    <a class="tile" id="p13" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/JavaLearningApp-main" target="_blank" rel="noopener noreferrer" data-i="13" data-kind="Learning application" data-stack="Kotlin, Jetpack Compose" data-kw="android java software" data-desc="An offline Android app for learning Java, with 31 levels, 414 lessons, quizzes, coding drills, and multi-file capstone projects. Progress stays on the device."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ff5a36"/><path d="M10 20h23v10a8 8 0 0 1-8 8h-7a8 8 0 0 1-8-8z" fill="#fffdf6"/><path d="M33 23h3a4 4 0 0 1 0 9h-3" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M17 15c0-3 3-3 3-6M25 15c0-3 3-3 3-6" fill="none" stroke="#08291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Java Mastery</span></a>
+                    <a class="tile" id="p14" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/dotnet-mastery-zero-to-advanced-main" target="_blank" rel="noopener noreferrer" data-i="14" data-kind="Learning platform" data-stack="C#, ASP.NET Core, React" data-kw="postgresql jwt dotnet software" data-desc="A full-stack learning platform with 26 levels, more than 600 quiz questions, an authenticated C# code runner, learner progress, and admin content management."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#2b59ff"/><path d="M19 9l-4 30M33 9l-4 30M10 18h30M8 30h30" fill="none" stroke="#fffdf6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">.NET Mastery</span></a>
+                    <h3>SOC labs</h3>
+                    <a class="tile" id="p24" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Sentinel%20Deployment%20and%20Threat%20hunt" target="_blank" rel="noopener noreferrer" data-i="24" data-kind="Lab / learning exercise" data-stack="Microsoft Sentinel, KQL, Azure" data-kw="siem soc cyber labs" data-desc="A Sentinel workspace set up from scratch: connected log sources, wrote KQL detection rules, and investigated the resulting incidents."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#2b59ff"/><circle cx="24" cy="24" r="10.5" fill="none" stroke="#fffdf6" stroke-width="3.4"/><path d="M24 7v9M24 32v9M7 24h9M32 24h9" fill="none" stroke="#fffdf6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="24" r="3.2" fill="#ffb62e"/></svg><span class="sr-only">Microsoft Sentinel threat hunt</span></a>
+                    <a class="tile" id="p25" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Sumo%20Logic%20Labs" target="_blank" rel="noopener noreferrer" data-i="25" data-kind="Lab / learning exercise" data-stack="Sumo Logic, AWS CloudTrail" data-kw="siem soc guardduty phishing cyber labs" data-desc="Sumo Logic lab work, including a simulated case that follows a phishing email through to stolen AWS credentials."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#86ccff"/><path d="M14 32a8 8 0 0 1-.5-16A11 11 0 0 1 34 17.5 7.5 7.5 0 0 1 35 32z" fill="#fffdf6"/><path d="M26 20l-9 11h6l-2 10 10-13h-6.500z" fill="#08291f"/></svg><span class="sr-only">Cloud SIEM investigations</span></a>
+                    <a class="tile" id="p22" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n" target="_blank" rel="noopener noreferrer" data-i="22" data-kind="Lab / learning exercise" data-stack="n8n, GPT, RSS" data-kw="automation soc automation ai cyber labs" data-desc="An n8n lab workflow that reads CVE feeds, produces AI-assisted summaries, and formats output for analyst review."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#86ccff"/><circle cx="14" cy="34" r="4.2" fill="#ff5a36"/><path d="M11 21a16 16 0 0 1 16 16M11 11a26 26 0 0 1 26 26" fill="none" stroke="#08291f" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">AI threat-feed automation</span></a>
+                    <a class="tile" id="p23" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Tines%20Phishing%20Email%20Analysis%20Automation" target="_blank" rel="noopener noreferrer" data-i="23" data-kind="Lab / learning exercise" data-stack="Tines, Elastic, Sublime Security" data-kw="automation soc cyber labs" data-desc="A configured phishing-analysis story for .eml parsing, metadata extraction, and email-threat triage."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><rect x="7" y="17" width="25" height="19" rx="2" fill="#08291f"/><path d="M10 20.500l9.5 7.500L29 20.5" fill="none" stroke="#fffdf6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /><path d="M39 8v18a5.5 5.5 0 0 1-9 4.5" fill="none" stroke="#ff5a36" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M27 27.500l6 1-4 5z" fill="#ff5a36"/></svg><span class="sr-only">Phishing triage with Tines</span></a>
+                    <a class="tile" id="p26" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Honeypot%20and%20Canary%20Token%20Monitoring" target="_blank" rel="noopener noreferrer" data-i="26" data-kind="Lab / learning exercise" data-stack="Cowrie, Canarytokens, Kali Linux" data-kw="deception detection cyber labs" data-desc="A Cowrie SSH honeypot and canary tokens, set up to record and alert on unauthorized access attempts."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffb62e"/><path d="M12 17h24l3 6c1 8-3 17-7 17H16c-4 0-8-9-7-17z" fill="#08291f"/><rect x="12" y="8" width="24" height="6" rx="3" fill="#08291f"/><path d="M17 23h14v5a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-5 1.5 2 2 0 0 1-4-.5z" fill="#fffdf6"/></svg><span class="sr-only">Honeypot and canary tokens</span></a>
+                    <a class="tile" id="p29" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Suricata%20Project" target="_blank" rel="noopener noreferrer" data-i="29" data-kind="Lab / learning exercise" data-stack="Suricata, network monitoring" data-kw=" cyber labs" data-desc="An IDS deployment and traffic-analysis exercise with supporting screenshots and investigation notes."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#bdf0d3"/><path d="M7 27h7l3.5-13 6 24 5-19 3 8H41" fill="none" stroke="#08291f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="23.5" cy="38" r="3.8" fill="#ff5a36"/></svg><span class="sr-only">Suricata IDS monitoring</span></a>
+                    <h3>Investigations</h3>
+                    <a class="tile" id="p30" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Phishing%20Email%20Analysis" target="_blank" rel="noopener noreferrer" data-i="30" data-kind="Lab / learning exercise" data-stack="Email headers, link analysis" data-kw=" cyber labs" data-desc="A documented phishing-email investigation covering suspicious indicators and analysis findings."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ff5a36"/><rect x="8" y="13" width="32" height="23" rx="2.5" fill="#fffdf6"/><path d="M12 17.500l12 9 12-9" fill="none" stroke="#08291f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="31.5" r="2" fill="#08291f"/></svg><span class="sr-only">Phishing email investigation</span></a>
+                    <a class="tile" id="p31" href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Cyber%20Assignments/Day%204%20Assignment.pdf" target="_blank" rel="noopener noreferrer" data-i="31" data-kind="Lab / learning exercise" data-stack="OSINT, reconnaissance" data-kw=" cyber labs" data-desc="A cybersecurity assignment covering reconnaissance and vulnerability analysis, with a supporting report."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#12a06f"/><circle cx="24" cy="24" r="14.5" fill="#fffdf6"/><path d="M24 10v28M10.5 19h27M10.5 29h27M24 10c-9 8-9 20 0 28M24 10c9 8 9 20 0 28" fill="none" stroke="#08291f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">OSINT and vulnerability analysis</span></a>
+                    <a class="tile" id="p32" href="https://github.com/aliray-yan/Evidence-Portfolio/blob/master/Cyber%20Assignments/Day%205%20Assignment.pdf" target="_blank" rel="noopener noreferrer" data-i="32" data-kind="Lab / learning exercise" data-stack="Web security, vulnerability assessment" data-kw=" cyber labs" data-desc="A documented web-security scanning assignment and analysis of findings."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><rect x="7" y="10" width="34" height="28" rx="3" fill="#08291f"/><circle cx="12.5" cy="15" r="1.7" fill="#ff5a36"/><circle cx="17.5" cy="15" r="1.7" fill="#ffb62e"/><rect x="10.5" y="19.5" width="27" height="15" rx="1" fill="#fffdf6"/><path d="M7 27h34" fill="none" stroke="#ffb62e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Web security scanning</span></a>
+                    <a class="tile" id="p27" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Nessus%20Project" target="_blank" rel="noopener noreferrer" data-i="27" data-kind="Lab / learning exercise" data-stack="Nessus, CVSS" data-kw=" cyber labs" data-desc="Lab vulnerability scanning and prioritization of findings by severity and remediation needs."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><rect x="9" y="10" width="7" height="29" rx="1.5" fill="#ff5a36"/><rect x="20.5" y="18" width="7" height="21" rx="1.5" fill="#ffb62e"/><rect x="32" y="28" width="7" height="11" rx="1.5" fill="#12a06f"/></svg><span class="sr-only">Nessus vulnerability assessment</span></a>
+                    <a class="tile" id="p28" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/SOC%20%2B%20Apprenticeship/Projects/Nmap%20Scan%20Project" target="_blank" rel="noopener noreferrer" data-i="28" data-kind="Lab / learning exercise" data-stack="Nmap, network enumeration" data-kw=" cyber labs" data-desc="Documented host discovery, port scanning, and service enumeration in a lab environment."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#08291f"/><path d="M24 12 12 34h24zM24 12v14L12 34M24 26l12 8" fill="none" stroke="#bdf0d3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="24" cy="12" r="4.6" fill="#ffb62e"/><circle cx="12" cy="34" r="4.6" fill="#fffdf6"/><circle cx="36" cy="34" r="4.6" fill="#fffdf6"/><circle cx="24" cy="26" r="3.8" fill="#bdf0d3"/></svg><span class="sr-only">Nmap scanning and enumeration</span></a>
+                    <h3>Evidence</h3>
+                    <a class="tile" id="p18" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Internships/Cyberster%20Internship" target="_blank" rel="noopener noreferrer" data-i="18" data-kind="Internship evidence" data-stack="SOC, incident response, forensics" data-kw=" cyber labs" data-desc="A repository of Cyberster internship work and supporting artifacts, with investigation and defensive-security exercises."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#08291f"/><circle cx="21" cy="21" r="11" fill="none" stroke="#fffdf6" stroke-width="3.8"/><path d="M29.5 29.5 39 39" fill="none" stroke="#fffdf6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 17.500h10v7H16z" fill="none" stroke="#ffb62e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Cyberster Internship</span></a>
+                    <a class="tile" id="p19" href="https://github.com/aliray-yan/Evidence-Portfolio" target="_blank" rel="noopener noreferrer" data-i="19" data-kind="Evidence collection" data-stack="Reports, labs, certificates" data-kw=" cyber labs" data-desc="Security lab reports, apprenticeship exercises, internship material, certifications, and learning evidence collected in one repository."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffb62e"/><path d="M7 14a3 3 0 0 1 3-3h9l4 5h15a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3z" fill="#08291f"/><path d="M15 22.500h18v9H15z" fill="none" stroke="#ffb62e" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg><span class="sr-only">Evidence Portfolio</span></a>
+                    <a class="tile" id="p21" href="https://github.com/aliray-yan/aliray-yan" target="_blank" rel="noopener noreferrer" data-i="21" data-kind="Profile repository" data-stack="Profile documentation" data-kw=" labs" data-desc="The README and profile material for my GitHub account. A profile repository rather than an application."><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#fffdf6"/><path d="M15 15v18M15 25c8 0 17-1 17-9" fill="none" stroke="#08291f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="15" cy="12" r="4.6" fill="#08291f"/><circle cx="32" cy="13" r="4.6" fill="#12a06f"/><circle cx="15" cy="36" r="4.6" fill="#ff5a36"/></svg><span class="sr-only">GitHub profile</span></a>
                 </div>
             </div>
-            <article class="case case-n8n wrap">
-                <div class="case-copy">
-                    <h3>From CVE feeds to analyst summaries</h3>
-                    <p class="project-kind">SOC apprenticeship lab</p>
-                    <p>I built an n8n workflow that reads vulnerability RSS feeds, uses GPT to summarize the findings, and
-                        formats the output for review. The lab explores how automation can support an analyst’s daily
-                        research.</p>
-                    <p class="case-detail"><strong>Related work</strong>Phishing-email parsing and triage with Elastic SIEM,
-                        a Tines story, and Sublime Security.</p>
-                    <div class="case-links"><a class="inline-link"
-                            href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/AI%20Automation%20Cyber%20Projects/Ai%20Threat%20Feed%20Automation%20n8n"
-                            target="_blank" rel="noopener noreferrer">Inspect the workflow</a></div>
-                </div>
-                <div class="case-image"><img src="images/projects/n8n-workflow.webp"
-                        alt="The n8n workflow: an RSS reader feeds a language-model step, which passes its summary to a formatting step"
-                        width="865" height="410" loading="lazy"></div>
-            </article>
-            <a class="collection-link" href="projects.html"><span class="wrap"><strong>All 33 projects and labs</strong><span>Filter
-                        by software, cybersecurity, or AI</span></span></a>
+            <div class="tie-bar">
+                <div class="wrap"><button class="tie-pause" id="tie-pause" type="button" aria-label="Pause the connections"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 6v12M16 6v12" /><path class="i-play" d="M8 5l11 7-11 7z" /></svg></button>
+                    <span class="tie-icons" id="tie-icons" aria-hidden="true"></span>
+                    <p id="tie-text"><strong>Every line is a real link</strong><span>Shared tools, shared methods, or one project feeding another.</span></p>
+                    <a class="inline-link" href="projects.html">Search and filter all 33</a></div>
+            </div>
+            <script type="application/json" id="ties">[[2,0,"IHADRS sends its alerts to SecureOps"],[2,12,"The same idea on Windows and Android"],[18,19,"The internship evidence is kept there"],[18,29,"Both use Suricata detection rules"],[23,30,"Both investigate phishing"],[28,31,"Both start with reconnaissance"],[27,32,"Both look for vulnerabilities"],[27,31,"Both assess vulnerabilities"],[20,1,"Two portfolio sites, built two ways"],[21,22,"The profile names n8n automation as a focus"],[4,6,"Both use computer vision"],[1,15,"Both use Prisma"],[9,12,"Both store data with Room"],[11,15,"Both work with language models"],[3,14,"Both use ASP.NET Core"],[2,26,"Both detect attacks"],[3,8,"Both use Spring Boot"],[22,23,"Both automate analyst work"],[4,7,"Both read images with OpenCV"],[5,17,"Both use scikit-learn"],[0,17,"Both use JWT sign-in"],[2,5,"Both use scikit-learn"],[2,17,"Both use scikit-learn"],[6,7,"Both read images with OpenCV"],[9,13,"Both are written in Kotlin"],[12,13,"Both are written in Kotlin"],[0,14,"Both use JWT sign-in"],[14,17,"Both use JWT sign-in"],[5,6,"Both are built with Next.js"],[0,24,"Both work in a SIEM"],[0,25,"Both work in a SIEM"],[24,25,"Both work in a SIEM"],[1,5,"Both are built with Next.js"],[1,10,"Both are built with Next.js"],[5,10,"Both are built with Next.js"],[1,6,"Both are built with Next.js"],[6,10,"Both are built with Next.js"],[4,17,"Both run on FastAPI"],[7,15,"Both store data in PostgreSQL"],[7,14,"Both store data in PostgreSQL"],[14,15,"Both store data in PostgreSQL"],[3,7,"Both store data in PostgreSQL"],[3,15,"Both store data in PostgreSQL"],[4,10,"Both are written in TypeScript"],[4,11,"Both are written in TypeScript"],[10,11,"Both are written in TypeScript"],[8,11,"Both use React"],[8,16,"Both use React"],[11,16,"Both use React"]]</script>
         </section>
         <section class="evidence" id="evidence">
             <div class="wrap section-title">
                 <h2>Shown, not claimed</h2>
-                <p>Screenshots from my SOC internship at Cyberster. The amber boxes are how I mark a finding. Drag the wall, or
-                    open any image at its source.</p>
+                <p>Screenshots from my SOC internship at Cyberster. The amber boxes are how I mark a finding. Drag the wall, or open any image at its source.</p>
             </div>
             <div class="wall">
                 <ul class="wall-track">
@@ -209,12 +244,13 @@
                     class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio" target="_blank" rel="noopener noreferrer">Browse all the evidence</a>
             </div>
         </section>
-        <section class="experience wrap" id="experience">
-            <div class="section-title">
-                <h2>Experience</h2>
-                <p>Practical work across application development and defensive security.</p>
-            </div>
-            <div class="experience-list">
+        <section class="experience" id="experience">
+            <div class="wrap">
+                <div class="section-title">
+                    <h2>Experience</h2>
+                    <p>Practical work across application development and defensive security.</p>
+                </div>
+                <div class="experience-list">
                     <article class="experience-item">
                         <p class="experience-date">Jun – Sep 2026</p>
                         <div>
@@ -262,12 +298,15 @@
                         </div>
                     </article>
                 </div>
+            </div>
         </section>
         <section class="about" id="about">
-            <div class="wrap">
+            <div class="wrap about-top">
                 <h2 class="sr-only">About and capabilities</h2>
-                <p class="about-lead">I’m interested in the point where building software and understanding its risks become
-                    the <span class="mark">same problem</span>.</p>
+                <p class="about-lead">Building software and understanding its risks are the <span class="mark">same problem</span>.</p>
+                <div class="portrait"><img src="images/ali-cutout.webp" srcset="images/ali-cutout-720.webp 720w, images/ali-cutout.webp 1280w" sizes="(max-width: 760px) 92vw, 44vw" alt="Ali Rayyan" width="1280" height="1470" loading="lazy"></div>
+            </div>
+            <div class="about-info"><div class="wrap">
                 <div class="about-body">
                 <p>My background combines BS Software Engineering at Government College University, Faisalabad, with
                     internships, SOC training, and independent projects. I’m looking for an early-career role where I
@@ -299,14 +338,15 @@
                     </dd>
                 </div>
             </dl>
-            </div>
+            </div></div>
         </section>
-        <section class="learning wrap">
-            <div class="section-title">
-                <h2>Professional learning</h2>
-                <p>Certificates and exercises that support the work above.</p>
-            </div>
-            <div class="certificate-list">
+        <section class="learning">
+            <div class="wrap">
+                <div class="section-title">
+                    <h2>Always learning</h2>
+                    <p>Certificates and exercises that support the work above.</p>
+                </div>
+                <div class="certificate-list">
                 <article>
                     <div>
                         <h3>IBM Cybersecurity Analyst</h3>
@@ -434,6 +474,7 @@
                 and Sumo Logic training. I held the Sumo Logic Cloud SIEM certification from August 2025 to August 2026.</p><a class="inline-link"
                 href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Certfications" target="_blank"
                 rel="noopener noreferrer">Browse the learning evidence</a>
+            </div>
         </section>
         <section class="resumes" id="resumes">
             <h2 class="sr-only">Resumes</h2>
@@ -447,16 +488,16 @@
                 <em>Download PDF</em></a>
         </section>
         <section class="contact" id="contact">
+            <svg class="cord" data-cord="contact" aria-hidden="true"><path /></svg>
             <div class="wrap">
-                <h2>Get in touch</h2>
+                <h2>Let’s talk</h2>
                 <p>Open to software engineering and SOC roles. Email is the fastest way to reach me.</p>
                 <a class="contact-email" href="mailto:alirayyancyber@gmail.com">alirayyancyber<wbr>@gmail.com</a>
-                <div class="contact-actions"><button class="button" id="copy-email">Copy email address</button><span
-                        class="sr-only" id="copy-status" role="status"></span></div>
+                <div class="contact-actions"><button class="button" id="copy-email">Copy email address</button><span class="sr-only" id="copy-status" role="status"></span></div>
             </div>
         </section>
     </main>
-<footer class="footer"><div class="wrap"><span>Ali Rayyan · Pakistan · <span id="year">2026</span></span>
+    <footer class="footer"><div class="wrap"><span>Ali Rayyan · Pakistan · <span id="year">2026</span></span>
         <div><a href="https://github.com/aliray-yan" target="_blank" rel="noopener noreferrer">GitHub</a><a
                 href="https://www.linkedin.com/in/ali-rayyan-cybersecurity/" target="_blank"
                 rel="noopener noreferrer">LinkedIn</a><a href="#main">Back to top</a></div>

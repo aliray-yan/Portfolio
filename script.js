@@ -14,6 +14,7 @@
     themeToggle.setAttribute('aria-pressed', String(dark));
     const text = themeToggle.querySelector('span');
     if (text) text.textContent = dark ? 'Light' : 'Dark';
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#08291f' : '#ffb62e');
   }
   syncThemeControl();
   themeToggle?.addEventListener('click', () => {
@@ -45,7 +46,7 @@
       else if (!event.shiftKey && document.activeElement === menu) { event.preventDefault(); first.focus(); }
     }
   });
-  matchMedia('(min-width: 861px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+  matchMedia('(min-width: 1001px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
   const search = document.getElementById('project-search');
   if (search) {
