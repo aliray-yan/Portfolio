@@ -144,7 +144,7 @@ function find(query) {
   return tiles.map((t, i) => {
     const text = `${nameOf(i)} ${t.dataset.stack} ${t.dataset.kw}`.toLowerCase();
     const hit = wants.filter(w => new RegExp(`(^|[^a-z])${w.replace(/[.*+?^${}()|[\]\\#]/g, '\\$&')}([^a-z]|$)`).test(text));
-    const lead = [0, 1, 2, 22, 24, 12].indexOf(i);
+    const lead = [0, 7, 2, 22, 24, 12].indexOf(i);
     return { i, t, hit, score: hit.length ? hit.length + (lead >= 0 ? 0.7 : 0) - (/learning exercise/i.test(t.dataset.kind) ? 0.2 : 0) : 0 };
   }).filter(m => m.score).sort((a, b) => b.score - a.score).slice(0, 5);
 }
@@ -219,6 +219,60 @@ function boardTies() {
   sync();
 }
 
+/* The blueprint lens. It follows the pointer and shows the 2D plan of whatever it is over. */
+function blueprintLens() {
+  const lens = $('.lens');
+  if (!lens) return;
+  const area = $('.lens-area', lens), now = { x: 0, y: 0, r: 0 };
+  let open = false, hint = null;
+  /* Outline of the house in the picture. Off it there is no plan to show, so the lens closes. */
+  const HOUSE = [[0.09, 0.43], [0.15, 0.63], [0.39, 0.87], [0.93, 0.26], [0.9, 0.15], [0.63, 0.06]];
+  const onHouse = (x, y) => {
+    const u = x / area.clientWidth, v = y / area.clientHeight;
+    return HOUSE.reduce((hit, [a, b], i) => { const [c, d] = HOUSE[(i + 5) % 6]; return (b > v) !== (d > v) && u < (c - a) * (v - b) / (d - b) + a ? !hit : hit; }, false);
+  };
+  const size = () => Math.max(46, Math.min(120, area.clientWidth * 0.16));
+  const paint = () => { for (const k of ['x', 'y', 'r']) area.style.setProperty(`--${k}`, `${now[k].toFixed(1)}px`); };
+  const go = (to, duration) => gsap.to(now, { ...to, duration: reduce ? 0 : duration, ease: 'power3.out', overwrite: 'auto', onUpdate: paint, onComplete: paint });
+  const stopHint = () => { if (hint) { hint.kill(); hint = null; } };
+  function at(x, y) {
+    stopHint();
+    if (!open && now.r < 2) { now.x = x; now.y = y; }
+    open = true;
+    go({ x, y }, 0.28); go({ r: onHouse(x, y) ? size() : 0 }, 0.45);
+  }
+  const shut = () => { stopHint(); open = false; go({ r: 0 }, 0.35); };
+  const from = e => { const b = area.getBoundingClientRect(); at(e.clientX - b.left, e.clientY - b.top); };
+  lens.classList.add('is-ready');
+  area.addEventListener('pointerenter', from);
+  area.addEventListener('pointermove', from);
+  area.addEventListener('pointerdown', from);
+  area.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') shut(); });
+  document.addEventListener('pointerdown', e => { if (open && !area.contains(e.target)) shut(); });
+  lens.addEventListener('focus', () => { if (lens.matches(':focus-visible')) at(area.clientWidth * 0.5, area.clientHeight * 0.5); });
+  lens.addEventListener('blur', shut);
+  lens.addEventListener('keydown', e => {
+    const step = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (e.key === 'Escape') shut();
+    if (!step) return;
+    e.preventDefault();
+    const w = area.clientWidth, h = area.clientHeight, aim = lens.aim && open ? lens.aim : [now.x, now.y];
+    lens.aim = [Math.max(0, Math.min(w, aim[0] + step[0] * w * 0.07)), Math.max(0, Math.min(h, aim[1] + step[1] * w * 0.07))];
+    at(...lens.aim);
+  });
+  addEventListener('resize', () => { if (open || now.r) shut(); });
+  /* Once, when first seen, the lens crosses the house by itself so people know it is there. */
+  if (!reduce) ScrollTrigger.create({ trigger: lens, start: 'center 72%', once: true, onEnter: () => {
+    if (open) return;
+    const w = area.clientWidth, h = area.clientHeight;
+    now.x = w * 0.64; now.y = h * 0.25;
+    hint = gsap.timeline({ onUpdate: paint, onComplete: () => { hint = null; } })
+      .to(now, { r: size(), duration: 0.6, ease: 'expo.out' }, 0.3)
+      .to(now, { x: w * 0.34, y: h * 0.52, duration: 1.7, ease: 'power2.inOut' }, 0.7)
+      .to(now, { r: 0, duration: 0.45, ease: 'power3.in' }, 2.6);
+  } });
+}
+
 /* A company name widens while it is the one being read. */
 $$('.experience-item').forEach(item => {
   if (reduce) item.classList.add('is-current');
@@ -263,7 +317,7 @@ function rows() {
   list.forEach(r => mo.observe(r, { attributes: true, attributeFilter: ['hidden'] }));
 }
 
-boardTies(); wall(); rows(); relay();
+blueprintLens(); boardTies(); wall(); rows(); relay();
 document.fonts?.ready.then(relay);
 addEventListener('load', relay);
 let wait = 0, width = innerWidth;

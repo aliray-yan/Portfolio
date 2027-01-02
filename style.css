@@ -118,6 +118,17 @@ p{text-wrap:pretty}
 .case-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;margin-top:24px}
 .screen>img{width:100%;border-radius:16px;box-shadow:0 34px 70px -34px rgb(8 41 31/.6)}
 figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
+/* The blueprint lens: the plan is drawn in the 3D view's own perspective, so its walls land on the real ones */
+.lens{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 34px 70px -34px rgb(8 41 31/.6)}
+.lens>img{width:100%}
+.lens-area{position:absolute;left:1.591%;top:9.673%;width:78.485%;height:90.327%;overflow:hidden;display:none;cursor:crosshair;touch-action:pan-y}
+.lens.is-ready .lens-area{display:block}
+.lens-plan{position:absolute;inset:0;background:#1f49d6;clip-path:circle(var(--r,0px) at var(--x,50%) var(--y,50%));pointer-events:none}
+.lens-plan svg{width:100%;height:100%}
+.lens-plan path{fill:none;stroke:#fff;stroke-width:2.6;stroke-linejoin:round}
+.lens-plan .bp-grid{stroke-width:1;opacity:.24}.lens-plan .bp-room{fill:#fff;fill-opacity:.1;stroke:none}.lens-plan .bp-wall{fill:#fff;stroke:none}
+.lens-plan text{fill:#fff;text-anchor:middle;font-weight:650}
+.lens-ring{position:absolute;left:0;top:0;width:calc(var(--r,0px)*2);height:calc(var(--r,0px)*2);transform:translate(calc(var(--x,0px) - 50%),calc(var(--y,0px) - 50%));border-radius:50%;box-shadow:inset 0 0 0 3px #fff,0 0 0 1px rgb(8 41 31/.35),0 12px 26px -8px rgb(8 41 31/.6);pointer-events:none}
 .screen-pad{background:#fafcfe;border-radius:16px;padding:clamp(14px,2.4vw,40px);box-shadow:0 34px 70px -34px rgb(8 41 31/.6)}.screen-pad>img{box-shadow:none;border-radius:0}
 .stop-text h3,.stop-wide:nth-child(2) h3{font-size:clamp(30px,4vw,64px);line-height:1.06}
 .stop-text{grid-template-columns:var(--col) minmax(0,8fr) minmax(0,4fr);align-items:end}
@@ -291,7 +302,7 @@ figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
   .cord path{--cw:26px}
   .trail{--col:64px;padding-top:96px}
   .trail-head{margin-left:calc(var(--col) + 16px)}.stop,.stop-text,.stop-phone,.match{column-gap:16px}
-  .screen>img,.screen-pad{border-radius:10px}.phone{width:min(230px,100%)}
+  .screen>img,.screen-pad,.lens{border-radius:10px}.phone{width:min(230px,100%)}
   .section-title,.evidence .section-title,.everything-head{grid-template-columns:1fr}
   .tiles{--t:calc((100vw - 2*var(--gutter) - 40px)/5)}.tiles h3{width:100%;height:auto;line-height:1.2;font-size:30px;margin-top:14px}.board.is-tying .tile:not(.is-on){opacity:.4}
   .tie-bar .wrap{gap:8px 12px;padding-block:10px;min-height:128px}.tie-icons svg{width:38px;height:38px}#tie-text span{font-size:14px}.tie-bar .inline-link{display:none}
