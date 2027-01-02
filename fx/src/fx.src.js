@@ -144,7 +144,7 @@ function find(query) {
   return tiles.map((t, i) => {
     const text = `${nameOf(i)} ${t.dataset.stack} ${t.dataset.kw}`.toLowerCase();
     const hit = wants.filter(w => new RegExp(`(^|[^a-z])${w.replace(/[.*+?^${}()|[\]\\#]/g, '\\$&')}([^a-z]|$)`).test(text));
-    const lead = [0, 7, 2, 22, 24, 12].indexOf(i);
+    const lead = [0, 7, 2, 22, 24, 4].indexOf(i);
     return { i, t, hit, score: hit.length ? hit.length + (lead >= 0 ? 0.7 : 0) - (/learning exercise/i.test(t.dataset.kind) ? 0.2 : 0) : 0 };
   }).filter(m => m.score).sort((a, b) => b.score - a.score).slice(0, 5);
 }
@@ -219,19 +219,22 @@ function boardTies() {
   sync();
 }
 
-/* The blueprint lens. It follows the pointer and shows the 2D plan of whatever it is over. */
-function blueprintLens() {
-  const lens = $('.lens');
-  if (!lens) return;
+/* A round lens that follows the pointer and shows what lies behind a picture:
+   the 2D plan of a 3D house, or the alert behind a dashboard. */
+function pictureLens(lens) {
   const area = $('.lens-area', lens), now = { x: 0, y: 0, r: 0 };
   let open = false, hint = null;
+  const alert = lens.classList.contains('lens-alert');
   /* Outline of the house in the picture. Off it there is no plan to show, so the lens closes. */
   const HOUSE = [[0.09, 0.43], [0.15, 0.63], [0.39, 0.87], [0.93, 0.26], [0.9, 0.15], [0.63, 0.06]];
-  const onHouse = (x, y) => {
+  const covers = (x, y) => {
+    if (alert) return true;
     const u = x / area.clientWidth, v = y / area.clientHeight;
     return HOUSE.reduce((hit, [a, b], i) => { const [c, d] = HOUSE[(i + 5) % 6]; return (b > v) !== (d > v) && u < (c - a) * (v - b) / (d - b) + a ? !hit : hit; }, false);
   };
-  const size = () => Math.max(46, Math.min(120, area.clientWidth * 0.16));
+  /* Sentences need a wider lens than rooms do. */
+  const size = () => alert ? Math.max(64, Math.min(150, area.clientWidth * 0.2)) : Math.max(46, Math.min(120, area.clientWidth * 0.16));
+  const [fromX, fromY, toX, toY] = alert ? [0.2, 0.3, 0.62, 0.3] : [0.64, 0.25, 0.34, 0.52];
   const paint = () => { for (const k of ['x', 'y', 'r']) area.style.setProperty(`--${k}`, `${now[k].toFixed(1)}px`); };
   const go = (to, duration) => gsap.to(now, { ...to, duration: reduce ? 0 : duration, ease: 'power3.out', overwrite: 'auto', onUpdate: paint, onComplete: paint });
   const stopHint = () => { if (hint) { hint.kill(); hint = null; } };
@@ -239,7 +242,7 @@ function blueprintLens() {
     stopHint();
     if (!open && now.r < 2) { now.x = x; now.y = y; }
     open = true;
-    go({ x, y }, 0.28); go({ r: onHouse(x, y) ? size() : 0 }, 0.45);
+    go({ x, y }, 0.28); go({ r: covers(x, y) ? size() : 0 }, 0.45);
   }
   const shut = () => { stopHint(); open = false; go({ r: 0 }, 0.35); };
   const from = e => { const b = area.getBoundingClientRect(); at(e.clientX - b.left, e.clientY - b.top); };
@@ -261,14 +264,14 @@ function blueprintLens() {
     at(...lens.aim);
   });
   addEventListener('resize', () => { if (open || now.r) shut(); });
-  /* Once, when first seen, the lens crosses the house by itself so people know it is there. */
+  /* Once, when first seen, the lens crosses the picture by itself so people know it is there. */
   if (!reduce) ScrollTrigger.create({ trigger: lens, start: 'center 72%', once: true, onEnter: () => {
     if (open) return;
     const w = area.clientWidth, h = area.clientHeight;
-    now.x = w * 0.64; now.y = h * 0.25;
+    now.x = w * fromX; now.y = h * fromY;
     hint = gsap.timeline({ onUpdate: paint, onComplete: () => { hint = null; } })
       .to(now, { r: size(), duration: 0.6, ease: 'expo.out' }, 0.3)
-      .to(now, { x: w * 0.34, y: h * 0.52, duration: 1.7, ease: 'power2.inOut' }, 0.7)
+      .to(now, { x: w * toX, y: h * toY, duration: 1.7, ease: 'power2.inOut' }, 0.7)
       .to(now, { r: 0, duration: 0.45, ease: 'power3.in' }, 2.6);
   } });
 }
@@ -317,7 +320,7 @@ function rows() {
   list.forEach(r => mo.observe(r, { attributes: true, attributeFilter: ['hidden'] }));
 }
 
-blueprintLens(); boardTies(); wall(); rows(); relay();
+$$('.lens').forEach(pictureLens); boardTies(); wall(); rows(); relay();
 document.fonts?.ready.then(relay);
 addEventListener('load', relay);
 let wait = 0, width = innerWidth;

@@ -42,11 +42,11 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Mona+Sans:wdth,wght@75..125,200..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=20270102">
-    <script src="script.js?v=20270102" defer></script>
+    <link rel="stylesheet" href="style.css?v=20270102c">
+    <script src="script.js?v=20270102c" defer></script>
     <script>try { var t = localStorage.getItem("portfolio-theme"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t } catch (e) { }</script>
     <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("js-fx"); setTimeout(function () { document.documentElement.classList.remove("js-fx") }, 3000) }</script>
-    <script src="fx/fx.js?v=20270102" defer></script>
+    <script src="fx/fx.js?v=20270102c" defer></script>
 </head>
 
 <body><a class="skip-link" href="#main">Skip to content</a>
@@ -123,28 +123,35 @@
                     </div>
                     <figure class="screen"><img src="images/projects/secureops-playbooks.webp" alt="The SecureOps playbook builder with an editable brute-force response workflow" width="1600" height="956" loading="lazy"><figcaption>The playbook builder, running locally with demo data.</figcaption></figure>
                 </article>
-                <article class="stop stop-text">
+                <article class="stop stop-wide">
                     <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ff5a36"/><rect x="8" y="10" width="32" height="22" rx="3" fill="#08291f"/><path d="M12 22h6l3-6 5 11 3-5h7" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><rect x="18" y="35" width="12" height="4" rx="1.5" fill="#08291f"/></svg></div>
                     <div class="stop-copy">
                         <h3>IHADRS Windows EDR</h3>
                         <p class="project-kind">Independent security software</p>
                         <p>An endpoint-detection tool that watches processes, files, the registry, and network activity on Windows, then explains what it flagged.</p>
                         <p>It ships with 30 detection rules mapped to MITRE ATT&amp;CK, behavioral and correlation engines, and more than 390 automated tests. Alerts queue locally and retry until SecureOps receives them.</p>
-                    </div>
-                    <div class="stop-side">
                         <p class="case-detail"><strong>Engineering focus</strong>Python, PyQt6 and a REST API. Rule engine, Isolation Forest baseline, and response actions.</p>
-                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank" rel="noopener noreferrer">IHADRS repository</a></div></div>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/EDR-Ihadrs-master" target="_blank" rel="noopener noreferrer">IHADRS repository</a></div>
+                    </div>
+                    <figure class="screen">
+                        <div class="lens lens-alert" tabindex="0" role="img" aria-label="The IHADRS main dashboard: counts of critical, high and medium alerts, five running monitors, and recent detections. A round lens shows one alert opened: critical ransomware, a program deleting Windows backup copies with the command vssadmin delete shadows.">
+                            <img src="images/projects/ihadrs-edr-dashboard.webp" alt="" width="1480" height="912" loading="lazy">
+                            <div class="lens-area"><div class="lens-plan"><img src="images/projects/ihadrs-edr-alert.webp" alt="" width="1480" height="912" loading="lazy"></div><div class="lens-ring"></div></div>
+                        </div>
+                        <figcaption>The main dashboard during simulated attacks. Move over it to read the ransomware alert.</figcaption>
+                    </figure>
                 </article>
                 <article class="stop stop-phone">
-                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#ffb62e"/><rect x="13" y="7" width="22" height="34" rx="4" fill="#08291f"/><path d="M24 14l7 2.500v6c0 5-3 7.8-7 9.5-4-1.7-7-4.5-7-9.500v-6z" fill="#fffdf6"/><rect x="21" y="35.5" width="6" height="2" rx="1.5" fill="#ffb62e"/></svg></div>
+                    <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#86ccff"/><rect x="8" y="14" width="23" height="20" rx="4" fill="#08291f"/><path d="M33 21l8-5v16l-8-5z" fill="#08291f"/><circle cx="19.5" cy="24" r="6" fill="#fffdf6"/><circle cx="19.5" cy="24" r="2.6" fill="#ff5a36"/></svg></div>
                     <div class="stop-copy">
-                        <h3>IHADRS Mobile</h3>
-                        <p class="project-kind">Android project foundation</p>
-                        <p>An offline-first mobile threat-defense foundation with local monitoring, detection layers, and response orchestration.</p>
-                        <p class="case-detail"><strong>Built with</strong>Kotlin, Jetpack Compose, Room, WorkManager</p>
-                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Cybersecurity%20Projects/IHADRSMobile-main" target="_blank" rel="noopener noreferrer">View Android project</a></div>
+                        <h3>SentinelAI</h3>
+                        <p class="project-kind">Final-year project, in development</p>
+                        <p>A local application for reviewing video evidence of police interactions. It takes uploaded video or a live phone camera, marks moments worth checking, and keeps the whole case in one place.</p>
+                        <p>The video models are experimental and still miss events, so a person makes every decision.</p>
+                        <p class="case-detail"><strong>Engineering focus</strong>React, FastAPI and OpenCV. Five access roles, audit trails, and encrypted media storage.</p>
+                        <div class="case-links"><a class="inline-link" href="https://github.com/aliray-yan/Evidence-Portfolio/tree/master/Software%20Engineering%20Projects/SentinelAI" target="_blank" rel="noopener noreferrer">SentinelAI repository</a></div>
                     </div>
-                    <div class="phone"><img src="images/ihadrs-mobile.jpeg" alt="IHADRS Mobile dashboard showing protection status and advice" loading="lazy" width="360" height="800"></div>
+                    <div class="phone"><img src="images/projects/sentinelai-case.webp" alt="A SentinelAI case on a phone, marked as a synthetic scenario, with its evidence player and export button" loading="lazy" width="390" height="824"></div>
                 </article>
                 <article class="stop stop-wide">
                     <div class="stop-tile"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#86ccff"/><circle cx="14" cy="34" r="4.2" fill="#ff5a36"/><path d="M11 21a16 16 0 0 1 16 16M11 11a26 26 0 0 1 26 26" fill="none" stroke="#08291f" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" /></svg></div>

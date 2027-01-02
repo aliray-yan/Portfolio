@@ -118,7 +118,7 @@ p{text-wrap:pretty}
 .case-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;margin-top:24px}
 .screen>img{width:100%;border-radius:16px;box-shadow:0 34px 70px -34px rgb(8 41 31/.6)}
 figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
-/* The blueprint lens: the plan is drawn in the 3D view's own perspective, so its walls land on the real ones */
+/* The picture lens. For the house, the plan is drawn in the 3D view's own perspective, so its walls land on the real ones */
 .lens{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 34px 70px -34px rgb(8 41 31/.6)}
 .lens>img{width:100%}
 .lens-area{position:absolute;left:1.591%;top:9.673%;width:78.485%;height:90.327%;overflow:hidden;display:none;cursor:crosshair;touch-action:pan-y}
@@ -128,10 +128,10 @@ figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
 .lens-plan path{fill:none;stroke:#fff;stroke-width:2.6;stroke-linejoin:round}
 .lens-plan .bp-grid{stroke-width:1;opacity:.24}.lens-plan .bp-room{fill:#fff;fill-opacity:.1;stroke:none}.lens-plan .bp-wall{fill:#fff;stroke:none}
 .lens-plan text{fill:#fff;text-anchor:middle;font-weight:650}
+.lens-alert .lens-area{left:0;top:0;width:100%;height:100%}.lens-alert .lens-plan{background:#111318}.lens-alert .lens-plan img{width:100%;height:100%;object-fit:cover}
 .lens-ring{position:absolute;left:0;top:0;width:calc(var(--r,0px)*2);height:calc(var(--r,0px)*2);transform:translate(calc(var(--x,0px) - 50%),calc(var(--y,0px) - 50%));border-radius:50%;box-shadow:inset 0 0 0 3px #fff,0 0 0 1px rgb(8 41 31/.35),0 12px 26px -8px rgb(8 41 31/.6);pointer-events:none}
 .screen-pad{background:#fafcfe;border-radius:16px;padding:clamp(14px,2.4vw,40px);box-shadow:0 34px 70px -34px rgb(8 41 31/.6)}.screen-pad>img{box-shadow:none;border-radius:0}
-.stop-text h3,.stop-wide:nth-child(2) h3{font-size:clamp(30px,4vw,64px);line-height:1.06}
-.stop-text{grid-template-columns:var(--col) minmax(0,8fr) minmax(0,4fr);align-items:end}
+.stop-wide:nth-child(2) h3{font-size:clamp(30px,4vw,64px);line-height:1.06}
 .stop-phone{grid-template-columns:var(--col) minmax(0,5fr) minmax(0,5fr)}
 .phone{justify-self:center;width:min(300px,100%);border-radius:36px;overflow:hidden;border:8px solid #0b1512;box-shadow:0 44px 80px -30px rgb(8 41 31/.75);aspect-ratio:360/760}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top}
@@ -280,7 +280,7 @@ figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
 
 @media(max-width:1180px){
   .simulation-group ul,.capabilities{grid-template-columns:1fr 1fr}
-  .stop,.stop-text,.stop-phone,.match{grid-template-columns:var(--col) minmax(0,1fr);row-gap:32px}
+  .stop,.stop-phone,.match{grid-template-columns:var(--col) minmax(0,1fr);row-gap:32px}
   .stop>:nth-child(3){grid-column:2}.stop-tile{grid-row:1/3}.phone{justify-self:start}
   .experience-date{grid-column:7/13;grid-row:auto}.experience-item div>p{grid-column:7/13}.experience-item h3{font-size:clamp(30px,4.2vw,50px)}
   .project-row{grid-template-columns:minmax(0,3fr) minmax(0,3fr)}.project-stack{grid-column:2}.project-row>img{display:none}
@@ -301,7 +301,7 @@ figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
 @media(max-width:760px){
   .cord path{--cw:26px}
   .trail{--col:64px;padding-top:96px}
-  .trail-head{margin-left:calc(var(--col) + 16px)}.stop,.stop-text,.stop-phone,.match{column-gap:16px}
+  .trail-head{margin-left:calc(var(--col) + 16px)}.stop,.stop-phone,.match{column-gap:16px}
   .screen>img,.screen-pad,.lens{border-radius:10px}.phone{width:min(230px,100%)}
   .section-title,.evidence .section-title,.everything-head{grid-template-columns:1fr}
   .tiles{--t:calc((100vw - 2*var(--gutter) - 40px)/5)}.tiles h3{width:100%;height:auto;line-height:1.2;font-size:30px;margin-top:14px}.board.is-tying .tile:not(.is-on){opacity:.4}
